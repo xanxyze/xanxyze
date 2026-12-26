@@ -5,7 +5,7 @@
 
 <p align="left" width="100%">
 
-<a href="https://nft.itis.top/lm"><img src="https://img.shields.io/badge/LSGif for iOS 6-FF1493?&style=for-the-badge&labelColor=white" /></a>
+<a href="https://xanxyze.github.io/lsgif-projpage"><img src="https://img.shields.io/badge/LSGif for iOS 6-FF1493?&style=for-the-badge&labelColor=white" /></a>
 
 </p>
 
