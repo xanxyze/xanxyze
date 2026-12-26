@@ -37,4 +37,5 @@
 <h3></h3>
 <h3 align="center" width="100%">@xanxyze</h3>
 
-<h6 align="center" width="100%">The content in this repository may not be copied or used without permission. Copyright © 2026, amin. All rights reserved.</h6>
+<h6 align="center" width="100%">© 2026 amin. All rights reserved.</h6>
+<h6 align="center" width="100%">The content in this repository may not be copied or used without permission.</h6>
