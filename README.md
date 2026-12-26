@@ -1,6 +1,6 @@
 <kbd>
 hi .
 </kbd>
-<h1 align="center">
+<h3 align="center">
   <a href="https://xanxyze.github.io/">@xanxyze</a>
-</h1>
+</h3>
