@@ -32,7 +32,7 @@ my page...<br>
 - rounder corners lol
 - updated workflow to push from profile repo to page
 
-*running ***legacy ios mode***:* <sub>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">releases</a></b></sub>
+*running ***legacy ios mode***:* <sup>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">releases</a></b></sup>
 
 ## platforms
 
