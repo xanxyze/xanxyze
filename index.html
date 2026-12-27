@@ -15,6 +15,15 @@
   <link rel="icon" type="image/png" sizes="96x96" href="ico/favicon-96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="ico/apple-touch-icon.png">
   <link rel="manifest" href="ico/site.webmanifest">
+  <script>
+    (function () {
+      var choice = "auto";
+      try { choice = localStorage.getItem("theme") || "auto"; } catch (e) {}
+      var root = document.documentElement;
+      root.setAttribute("data-choice", choice);
+      if (choice !== "auto") root.setAttribute("data-theme", choice);
+    })();
+  </script>
   <style>
     :root {
       color-scheme: light dark;
@@ -22,14 +31,31 @@
       --card: #ffffff;
       --text: #222222;
       --pink: #ff1493;
+      --sky-top: #c9dcf5;
+      --sky: linear-gradient(to bottom, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%);
     }
 
     @media (prefers-color-scheme: dark) {
-      :root {
+      :root:not([data-theme="light"]) {
         --bg: #111014;
         --card: #1b1a20;
         --text: #eeeeee;
+        --sky-top: #0b0e20;
+        --sky: linear-gradient(to bottom, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%);
       }
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #111014;
+      --card: #1b1a20;
+      --text: #eeeeee;
+      --sky-top: #0b0e20;
+      --sky: linear-gradient(to bottom, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%);
+    }
+
+    :root[data-theme="light"] {
+      color-scheme: light;
     }
 
     html {
@@ -41,7 +67,7 @@
 
     body {
       margin: 0;
-      padding: 16px;
+      padding: 64px 16px 16px;
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.5;
@@ -55,12 +81,9 @@
       max-width: 768px;
       margin: 0 auto;
       padding: 10px 32px;
-      border: 2px solid transparent;
       border-radius: 24px;
       overflow-wrap: break-word;
-      background:
-        linear-gradient(var(--card), var(--card)) padding-box,
-        linear-gradient(to bottom, rgba(255, 182, 193, 0), #ffb6c1 50%, #ff1493) border-box;
+      background: var(--card);
     }
 
     img {
@@ -71,22 +94,103 @@
       color: var(--pink);
     }
 
-    :root {
-      --sky-top: #c9dcf5;
-      --sky:
-        linear-gradient(to bottom, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%);
+    #theme {
+      position: fixed;
+      top: calc(env(safe-area-inset-top, 0px) + 12px);
+      right: calc(env(safe-area-inset-right, 0px) + 12px);
+      z-index: 10;
+      display: flex;
+      padding: 2px;
+      border-radius: 999px;
+      background: var(--card);
     }
 
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --sky-top: #0b0e20;
-        --sky:
-          linear-gradient(to bottom, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%);
-      }
+    #theme::before {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 44px;
+      height: 32px;
+      border-radius: 999px;
+      background: #ffb6c1;
+      transform: translateX(44px);
+      transition: transform .25s ease;
+    }
+
+    :root[data-choice="light"] #theme::before {
+      transform: translateX(0);
+    }
+
+    :root[data-choice="dark"] #theme::before {
+      transform: translateX(88px);
+    }
+
+    #theme button {
+      position: relative;
+      width: 44px;
+      height: 32px;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--text);
+      font: 600 12px -apple-system, BlinkMacSystemFont, sans-serif;
+      cursor: pointer;
+      transition: color .25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    #theme button[aria-pressed="true"] {
+      color: #222222;
+    }
+
+    #theme svg {
+      width: 16px;
+      height: 16px;
+      vertical-align: middle;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
   </style>
 </head>
 <body>
+  <nav id="theme" aria-label="appearance">
+    <button type="button" data-set="light" aria-label="light">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg>
+    </button>
+    <button type="button" data-set="auto">auto</button>
+    <button type="button" data-set="dark" aria-label="dark">
+      <svg viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg>
+    </button>
+  </nav>
   <main id="frame"><!--content--></main>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll("#theme button");
+
+      function apply(choice) {
+        root.setAttribute("data-choice", choice);
+        if (choice === "auto") root.removeAttribute("data-theme");
+        else root.setAttribute("data-theme", choice);
+        for (var i = 0; i < buttons.length; i++) {
+          buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-set") === choice);
+        }
+      }
+
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].addEventListener("click", function () {
+          var choice = this.getAttribute("data-set");
+          apply(choice);
+          try { localStorage.setItem("theme", choice); } catch (e) {}
+        });
+      }
+
+      apply(root.getAttribute("data-choice"));
+    })();
+  </script>
 </body>
 </html>
