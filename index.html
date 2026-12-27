@@ -67,6 +67,17 @@
     a {
       color: var(--pink);
     }
+    body::after {
+      content: "";
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      background: #ffedde;
+      mix-blend-mode: multiply;
+      pointer-events: none;
+    }
   </style>
 </head>
 <body>
