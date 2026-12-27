@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>@xanxyze</title>
+  <meta name="color-scheme" content="light dark">
   <meta name="description" content="amin • legacy ios, shortcuts, and full-stack dev">
   <meta name="theme-color" content="#ff1493">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -22,6 +23,8 @@
       var root = document.documentElement;
       root.setAttribute("data-choice", choice);
       if (choice !== "auto") root.setAttribute("data-theme", choice);
+      var meta = document.querySelector('meta[name="color-scheme"]');
+      meta.content = choice === "light" ? "light only" : choice === "dark" ? "dark" : "light dark";
     })();
   </script>
   <style>
@@ -55,7 +58,7 @@
     }
 
     :root[data-theme="light"] {
-      color-scheme: only light;
+      color-scheme: light only;
     }
 
     html {
@@ -193,6 +196,8 @@
 
       function apply(choice) {
         root.setAttribute("data-choice", choice);
+        document.querySelector('meta[name="color-scheme"]').content =
+          choice === "light" ? "light only" : choice === "dark" ? "dark" : "light dark";
         if (choice === "auto") root.removeAttribute("data-theme");
         else root.setAttribute("data-theme", choice);
         for (var i = 0; i < buttons.length; i++) {
