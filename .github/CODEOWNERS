@@ -1,0 +1,9 @@
+# protected page stuff
+/ico/ @xanxyze
+/404.html @xanxyze
+/index.html @xanxyze
+/README.md @xanxyze
+
+# protect protections lol
+/.github/CODEOWNERS @xanxyze
+/.github/workflows/protect-paths.yml @xanxyze
