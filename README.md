@@ -28,6 +28,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 - dawn/dusk sky backgrounds for light/dark themes
 - rounder corners lol
 - updated workflow to push from profile repo to page
+- added legacy ios mode: turn on to cater to ios 6 safari webkit
 
 ## platforms
 
