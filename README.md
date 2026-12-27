@@ -7,6 +7,9 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 
 [![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif)<br><sub>[<b>v1.0.0</b> see release for more]</sub><br>
 *get gifs on your lock screen with this .deb theme (requires winterboard)*
+- supports ios 2-6*
+- supports iphone, ipod touch, and adapted to both rotations on ipad
+- bring a gif matching your device resolution!
 
 ### shortcuts
 
