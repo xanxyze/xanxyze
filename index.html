@@ -69,6 +69,36 @@
     a {
       color: var(--pink);
     }
+
+    :root {
+      --sky:
+        radial-gradient(60% 6% at 20% 58%, rgba(255,255,255,.7), transparent 100%),
+        radial-gradient(70% 5% at 85% 70%, rgba(255,182,193,.6), transparent 100%),
+        radial-gradient(50% 4% at 65% 82%, rgba(255,255,255,.6), transparent 100%),
+        linear-gradient(to bottom, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --sky:
+          radial-gradient(60% 6% at 20% 62%, rgba(255,182,193,.18), transparent 100%),
+          radial-gradient(70% 5% at 85% 74%, rgba(255,20,147,.22), transparent 100%),
+          radial-gradient(50% 4% at 60% 86%, rgba(255,182,193,.2), transparent 100%),
+          linear-gradient(to bottom, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%);
+      }
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: -60px;
+      right: 0;
+      bottom: -60px;
+      left: 0;
+      z-index: -1;
+      background: var(--sky);
+      pointer-events: none;
+    }
   </style>
 </head>
 <body>
