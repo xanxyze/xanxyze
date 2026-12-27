@@ -16,14 +16,14 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 
 ### shortcuts
 
-[![revokeguard](https://shields.io)](https://www.icloud.com/shortcuts/bb50e8b444284c349c489c51b4706bcd)<br><sub>[<b>v1.2.5</b> refined network isolation]</sub><br>
+[![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27white%27%20stroke-width%3D%272%27%3E%3Cpath%20d%3D%27M12%203l7%204v5c0%205-3%208-7%209-4-1-7-4-7-9V7l7-4z%27/%3E%3Cpath%20d%3D%27M9%2012l2%202%204-4%27/%3E%3C/svg%3E)](https://www.icloud.com/shortcuts/bb50e8b444284c349c489c51b4706bcd)<br><sub>[<b>v1.2.5</b> refined network isolation]</sub><br>
 *block sideloaded app revocations via dns*
 - includes multiple dns options
 - network isolation (turns off wifi, data, and vpns/turns on airplane mode to assist the dns)
 
 ### xanxyze.github.io
 
-[![visit](https://shields.io)](https://xanxyze.github.io/)
+[![visit](https://img.shields.io/badge/-FF1493?style=for-the-badge&logo=data:image/svg%2Bxml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27white%27%20stroke-width%3D%272%27%3E%3Cpath%20d%3D%27M14%205h5v5M10%2014L19%205M19%2013v6H5V5h6%27/%3E%3C/svg%3E)](https://xanxyze.github.io/)
 <br><sub>[<b>12/27/26</b> design and workflow updates]</sub><br>
 *what's new...*
 - added theme switcher (manual light will not work on ios 27.3+ adaptive dark mode)
@@ -50,7 +50,7 @@ running [legacy ios mode v1.0.0](https://github.com/xanxyze/xanxyze/releases)
 [![php](https://img.shields.io/badge/php-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=php&logoColor=white)](https://xanxyze.github.io/)
 
 [![machine learning / tensorflow](https://img.shields.io/badge/machine_learning_%2F_tensorflow-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tensorflow&logoColor=white)](https://xanxyze.github.io/)
-[![shortcuts stuff](https://shields.io)](https://xanxyze.github.io/)
+[![shortcuts stuff](https://img.shields.io/badge/shortcuts_stuff-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27white%27%20stroke-width%3D%272%27%3E%3Cpath%20d%3D%27M13%202L4%2014h7l-1%208%209-12h-7l1-8z%27/%3E%3C/svg%3E)](https://xanxyze.github.io/)
 
 # make this
 
