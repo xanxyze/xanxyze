@@ -1,4 +1,3 @@
-
 name: build page
 
 on:
@@ -16,8 +15,6 @@ jobs:
     steps:
       - name: see profile repo
         uses: actions/checkout@v4
-        with:
-          persist-credentials: false
 
       - name: put README.md in page template
         run: |
@@ -38,33 +35,15 @@ jobs:
             );
           '
 
-      - name: verify deployment
-        run: |
-          test -d ico
-          test -f 404.html
-          test -f index.html
-          test -f README.md
-
-      - name: gen github app token
-        id: app-token
-        uses: actions/create-github-app-token@v3
-        with:
-          client-id: ${{ vars.DEPLOY_APP_CLIENT_ID }}
-          private-key: ${{ secrets.DEPLOY_APP_PRIVATE_KEY }}
-          owner: xanxyze
-          repositories: xanxyze.github.io
-          permission-contents: write
-
       - name: see main page repo
         uses: actions/checkout@v4
         with:
           repository: xanxyze/xanxyze.github.io
-          token: ${{ steps.app-token.outputs.token }}
+          token: ${{ secrets.PAGES_DEPLOY_TOKEN }}
           path: published
           ref: main
-          persist-credentials: true
 
-      - name: sync protected files
+      - name: push updates
         run: |
           rsync -av --delete \
             --exclude='.git' \
@@ -73,14 +52,10 @@ jobs:
             --exclude='LICENSE' \
             ./ published/
 
-      - name: commit and push updates
-        env:
-          APP_ID: ${{ vars.DEPLOY_APP_CLIENT_ID }}
-        run: |
           cd published
 
-          git config user.name "xanxyze-deployer[bot]"
-          git config user.email "${APP_ID}+xanxyze-deployer[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -A
 
