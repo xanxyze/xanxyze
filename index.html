@@ -23,10 +23,10 @@
       var root = document.documentElement;
       root.setAttribute("data-choice", choice);
       if (choice !== "auto") root.setAttribute("data-theme", choice);
-      var legacy = null;
-      try { legacy = localStorage.getItem("legacy"); } catch (e) {}
-      var oldIOS = /(iPhone|iPad|iPod).*OS [2-6]_/.test(navigator.userAgent);
-      if (legacy === "1" || (legacy === null && oldIOS)) root.className = "legacy";
+      var saved = null;
+      try { saved = localStorage.getItem("ios6"); } catch (e) {}
+      var isOld = !(window.CSS && CSS.supports && CSS.supports("color", "var(--a)"));
+      if (saved === "1" || (saved === null && isOld)) root.className = "old";
       var meta = document.querySelector('meta[name="color-scheme"]');
       meta.content = choice === "light" ? "light only" : choice === "dark" ? "dark" : "light dark";
     })();
@@ -181,10 +181,31 @@
       stroke-linejoin: round;
     }
 
-    /* legacy: iOS 6 WebKit, no variables or flexbox */
+    /* iOS 6 WebKit: same design without variables, flexbox, max() or env() */
     main, nav { display: block; }
+    html.old { background: #c9dcf5 -webkit-linear-gradient(top, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%); }
+    html.old body { color: #222222; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    html.old #frame { background: #ffffff; word-wrap: break-word; }
+    html.old img { height: auto; }
+    html.old a { color: #ff1493; }
+    html.old #theme { display: -webkit-box; top: 16px; right: 32px; background: #ffffff; }
+    html.old #theme::before { -webkit-transform: translateX(44px); }
+    html.old[data-choice="light"] #theme::before { -webkit-transform: translateX(0); }
+    html.old[data-choice="dark"] #theme::before { -webkit-transform: translateX(88px); }
+    html.old #theme button { display: block; color: #222222; }
+    html.old[data-theme="dark"] { background: #0b0e20 -webkit-linear-gradient(top, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%); }
+    html.old[data-theme="dark"] body { color: #eeeeee; }
+    html.old[data-theme="dark"] #frame, html.old[data-theme="dark"] #theme { background: #1b1a20; }
+    html.old[data-theme="dark"] #theme button { color: #eeeeee; }
+    html.old[data-theme="dark"] #theme button[aria-pressed="true"] { color: #222222; }
+    html.old #theme.scrolled { background: #222222; }
+    html.old #theme.scrolled button { color: #ffffff; }
+    html.old #theme.scrolled::before { background: #ff1493; }
+    html.old[data-theme="dark"] #theme.scrolled { background: #eeeeee; }
+    html.old[data-theme="dark"] #theme.scrolled button { color: #1b1a20; }
+    html.old[data-theme="dark"] #theme.scrolled button[aria-pressed="true"] { color: #ffffff; }
 
-    #legacy {
+    #mode {
       position: fixed;
       top: 16px;
       left: 16px;
@@ -201,7 +222,7 @@
       color: var(--text);
     }
 
-    #legacy svg {
+    #mode svg {
       width: 18px;
       height: 18px;
       vertical-align: middle;
@@ -212,58 +233,12 @@
       stroke-linejoin: round;
     }
 
-    #legacy[aria-pressed="true"] { background: #ff1493; color: #ffffff; }
-
-    html.legacy { background: #c9dcf5 -webkit-linear-gradient(top, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%); }
-    html.legacy body { color: #222222; font-family: "Helvetica Neue", Helvetica, sans-serif; }
-    html.legacy #frame {
-      background: #ffffff;
-      padding: 8px 16px;
-      border: 1px solid #b9a5ad;
-      border-radius: 10px;
-      word-wrap: break-word;
-      -webkit-box-shadow: 0 1px 4px rgba(0, 0, 0, .3);
-    }
-    html.legacy img { max-width: 100%; height: auto; }
-    html.legacy a { color: #ff1493; }
-    html.legacy #legacy, html.legacy #theme {
-      border: 1px solid #b9a5ad;
-      -webkit-box-shadow: 0 1px 3px rgba(0, 0, 0, .4);
-    }
-    html.legacy #legacy[aria-pressed="true"] {
-      background: #ff1493 -webkit-linear-gradient(top, #ff7cc2, #ff1493 50%, #e60f82);
-      color: #ffffff;
-    }
-    html.legacy #theme {
-      display: -webkit-box;
-      right: 16px;
-      background: #ffffff;
-    }
-    html.legacy #theme::before {
-      background: #ffb6c1 -webkit-linear-gradient(top, #ffd6de, #ffb6c1);
-      -webkit-transform: translateX(44px);
-    }
-    html.legacy[data-choice="light"] #theme::before { -webkit-transform: translateX(0); }
-    html.legacy[data-choice="dark"] #theme::before { -webkit-transform: translateX(88px); }
-    html.legacy #theme button { display: block; color: #222222; }
-    html.legacy[data-theme="dark"] { background: #0b0e20 -webkit-linear-gradient(top, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%); }
-    html.legacy[data-theme="dark"] body { color: #eeeeee; }
-    html.legacy[data-theme="dark"] #frame, html.legacy[data-theme="dark"] #legacy[aria-pressed="false"] { background: #1b1a20; color: #eeeeee; border-color: #000000; }
-    html.legacy[data-theme="dark"] #theme { background: #1b1a20; border-color: #000000; }
-    html.legacy[data-theme="dark"] #theme button { color: #eeeeee; }
-    html.legacy[data-theme="dark"] #theme button[aria-pressed="true"] { color: #222222; }
-    @media (prefers-color-scheme: dark) {
-      html.legacy:not([data-theme="light"]) { background: #0b0e20 -webkit-linear-gradient(top, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%); }
-      html.legacy:not([data-theme="light"]) body { color: #eeeeee; }
-      html.legacy:not([data-theme="light"]) #frame, html.legacy:not([data-theme="light"]) #legacy[aria-pressed="false"] { background: #1b1a20; color: #eeeeee; border-color: #000000; }
-      html.legacy:not([data-theme="light"]) #theme { background: #1b1a20; border-color: #000000; }
-      html.legacy:not([data-theme="light"]) #theme button { color: #eeeeee; }
-      html.legacy:not([data-theme="light"]) #theme button[aria-pressed="true"] { color: #222222; }
-    }
+    html.old[data-theme="dark"] #mode { background: #1b1a20; color: #eeeeee; }
+    #mode[aria-pressed="true"], html.old[data-theme="dark"] #mode[aria-pressed="true"] { background: #ff1493; color: #ffffff; }
   </style>
 </head>
 <body>
-  <button type="button" id="legacy" aria-label="legacy mode">
+  <button type="button" id="mode" aria-label="ios 6 mode">
     <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></svg>
   </button>
   <nav id="theme" aria-label="appearance">
@@ -302,13 +277,13 @@
 
       apply(root.getAttribute("data-choice"));
 
-      var old = document.getElementById("legacy");
-      old.setAttribute("aria-pressed", root.className === "legacy");
-      old.addEventListener("click", function () {
-        var on = root.className !== "legacy";
-        root.className = on ? "legacy" : "";
-        old.setAttribute("aria-pressed", on);
-        try { localStorage.setItem("legacy", on ? "1" : "0"); } catch (e) {}
+      var mode = document.getElementById("mode");
+      mode.setAttribute("aria-pressed", root.className === "old");
+      mode.addEventListener("click", function () {
+        var on = root.className !== "old";
+        root.className = on ? "old" : "";
+        mode.setAttribute("aria-pressed", on);
+        try { localStorage.setItem("ios6", on ? "1" : "0"); } catch (e) {}
       }, false);
 
       var nav = document.getElementById("theme");
