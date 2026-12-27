@@ -9,8 +9,8 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 *get gifs on your lock screen with this .deb theme (requires winterboard)*
 - supports ios 2-6*
 - supports iphone, ipod touch, and adapted to both rotations on ipad*
-- bring a gif matching your device resolution!
-*only tested on original ipad mini, ios 6.1.3. feedback welcome — contact me on the platforms below.
+- bring a gif matching your device resolution!<br>
+<sub>*only tested on original ipad mini, ios 6.1.3. feedback welcome — contact me on the platforms below.</sub>
 
 ### shortcuts
 
