@@ -26,6 +26,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 *what's new...*
 - added theme switcher (manual light will not work on ios 27.3+ adaptive dark mode)
 - dawn/dusk sky backgrounds for light/dark themes
+- rounder corners lol
 
 ## platforms
 
