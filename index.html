@@ -74,7 +74,7 @@
 
     body {
       margin: 0;
-      padding: 68px 16px 16px;
+      padding: 72px 16px 16px;
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.5;
@@ -108,7 +108,7 @@
       z-index: 10;
       display: flex;
       transition: background-color .25s ease;
-      padding: 2px;
+      padding: 4px;
       border-radius: 999px;
       background: var(--card);
     }
@@ -133,8 +133,8 @@
     #theme::before {
       content: "";
       position: absolute;
-      top: 2px;
-      left: 2px;
+      top: 4px;
+      left: 4px;
       width: 44px;
       height: 32px;
       border-radius: 999px;
@@ -208,14 +208,16 @@
     #mode {
       position: fixed;
       top: 16px;
-      left: 16px;
+      left: 32px;
+      left: max(32px, calc(50% - 400px));
       z-index: 10;
-      width: 36px;
-      height: 36px;
+      height: 40px;
+      white-space: nowrap;
+      font: 600 12px -apple-system, "Helvetica Neue", sans-serif;
       margin: 0;
-      padding: 0;
+      padding: 0 14px;
       border: 0;
-      border-radius: 18px;
+      border-radius: 20px;
       background: #ffffff;
       background: var(--card);
       color: #222222;
@@ -223,8 +225,9 @@
     }
 
     #mode svg {
-      width: 18px;
-      height: 18px;
+      width: 16px;
+      height: 16px;
+      margin-right: 6px;
       vertical-align: middle;
       fill: none;
       stroke: currentColor;
@@ -235,11 +238,50 @@
 
     html.old[data-theme="dark"] #mode { background: #1b1a20; color: #eeeeee; }
     #mode[aria-pressed="true"], html.old[data-theme="dark"] #mode[aria-pressed="true"] { background: #ff1493; color: #ffffff; }
+
+    #mode.scrolled,
+    html.old[data-theme="dark"] #mode.scrolled {
+      background: #222222;
+      color: #ffffff;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, .35);
+    }
+
+    html[data-theme="dark"] #mode.scrolled,
+    html.old[data-theme="dark"] #mode.scrolled {
+      background: #eeeeee;
+      color: #1b1a20;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]):not(.old) #mode.scrolled {
+        background: #eeeeee;
+        color: #1b1a20;
+      }
+    }
+
+    #mode.scrolled[aria-pressed="true"] {
+      background: #ff1493 !important;
+      color: #ffffff !important;
+    }
+
+    @media (max-width: 379px) {
+      #mode,
+      html.old #mode {
+        left: 16px;
+        padding: 0 10px;
+        font-size: 11px;
+      }
+
+      #theme,
+      html.old #theme {
+        right: 16px;
+      }
+    }
   </style>
 </head>
 <body>
-  <button type="button" id="mode" aria-label="ios 6 mode">
-    <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></svg>
+  <button type="button" id="mode">
+    <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></svg>legacy ios mode?
   </button>
   <nav id="theme" aria-label="appearance">
     <button type="button" data-set="light" aria-label="light">
@@ -288,8 +330,13 @@
 
       var nav = document.getElementById("theme");
       function onScroll() {
-        if (window.pageYOffset > 8) nav.classList.add("scrolled");
-        else nav.classList.remove("scrolled");
+        if (window.pageYOffset > 8) {
+          nav.classList.add("scrolled");
+          mode.classList.add("scrolled");
+        } else {
+          nav.classList.remove("scrolled");
+          mode.classList.remove("scrolled");
+        }
       }
       window.addEventListener("scroll", onScroll, { passive: true });
       onScroll();
