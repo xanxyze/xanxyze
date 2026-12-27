@@ -5,7 +5,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 
 ### legacy ios
 
-[![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif) <sup><— these are buttons!</sup><br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/lsgif/releases) for more]</sub><br>
+[![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif) <sup><< these are buttons!</sup><br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/lsgif/releases) for more]</sub><br>
 *get gifs on your lock screen with this .deb theme (requires winterboard)*
 - supports ios 2-6*
 - supports iphone, ipod touch, and adapted to both rotations on ipad*
