@@ -20,7 +20,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 ## platforms
 
 [![github](https://img.shields.io/badge/github-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://github.com/xanxyze)
-[![routinehub](https://img.shields.io/badge/routinehub-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1sYXllcnMiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xMi44MyAyLjE4YTIgMiAwIDAgMC0xLjY2IDBMMi42IDYuMDhhMSAxIDAgMCAwIDAgMS44M2w4LjU4IDMuOTFhMiAyIDAgMCAwIDEuNjYgMGw4LjU4LTMuOWExIDEgMCAwIDAgMC0xLjgzeiIgLz4gPHBhdGggZD0iTTIgMTJhMSAxIDAgMCAwIC41OC45MWw4LjYgMy45MWEyIDIgMCAwIDAgMS42NSAwbDguNTgtMy45QTEgMSAwIDAgMCAyMiAxMiIgLz4gPHBhdGggZD0iTTIgMTdhMSAxIDAgMCAwIC41OC45MWw4LjYgMy45MWEyIDIgMCAwIDAgMS42NSAwbDguNTgtMy45QTEgMSAwIDAgMCAyMiAxNyIgLz4gPC9zdmc%2B)](https://routinehub.co/user/xanxyze)
+[![discord](https://img.shields.io/badge/discord-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=discord&logoColor=white)](https://discord.com/users/1362599218719756361)
 [![tiktok](https://img.shields.io/badge/tiktok-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xanxyze)
 [![reddit](https://img.shields.io/badge/reddit-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=reddit&logoColor=white)](https://www.reddit.com/user/xanxyze)
 
