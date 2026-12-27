@@ -46,7 +46,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 [![machine learning / tensorflow](https://img.shields.io/badge/machine_learning_%2F_tensorflow-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tensorflow&logoColor=white)](https://xanxyze.github.io/)
 [![shortcuts stuff](https://img.shields.io/badge/shortcuts_stuff-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS16YXAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNS45MTQgNGExLjUgMS41IDAgMCAwLTIuNDc0LTEuNTYxbC05IDlBMS41IDEuNSAwIDAgMCA1LjUgMTRoNC4wMDJhLjUuNSAwIDAgMSAuNDcxLjY2Nkw4LjA4NiAyMGExLjUgMS41IDAgMCAwIDIuNDc1IDEuNTZsOS05QTEuNSAxLjUgMCAwIDAgMTguNSAxMGgtMy45OTdhLjUuNSAwIDAgMS0uNDcyLS42Njd6IiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
 
-## make your own
+# make this
 
 want a page like this? [copy what i've done](https://github.com/xanxyze/xanxyze) – just swap in your own name, projects and links.
 
