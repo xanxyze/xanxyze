@@ -28,6 +28,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 - dawn/dusk sky backgrounds for light/dark themes
 - rounder corners lol
 - updated workflow to push from profile repo to page
+
 running [legacy ios mode v1.0.0](https://github.com/xanxyze/xanxyze/releases)
 
 ## platforms
