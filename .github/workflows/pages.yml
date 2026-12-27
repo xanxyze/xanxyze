@@ -1,4 +1,3 @@
-
 name: build page
 
 on:
@@ -51,6 +50,7 @@ jobs:
             --exclude='.github' \
             --exclude='published' \
             --exclude='xanxyze' \
+            --exclude='LICENSE' \
             ./ published/
 
           cd published
