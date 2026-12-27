@@ -11,7 +11,9 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 ### shortcuts
 
 [![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zaGllbGQtY2hlY2siIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0yMCAxM2MwIDUtMy41IDcuNS03LjY2IDguOTVhMSAxIDAgMCAxLS42Ny0uMDFDNy41IDIwLjUgNCAxOCA0IDEzVjZhMSAxIDAgMCAxIDEtMWMyIDAgNC41LTEuMiA2LjI0LTIuNzJhMS4xNyAxLjE3IDAgMCAxIDEuNTIgMEMxNC41MSAzLjgxIDE3IDUgMTkgNWExIDEgMCAwIDEgMSAxeiIgLz4gPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIgLz4gPC9zdmc%2B)](https://www.icloud.com/shortcuts/bb50e8b444284c349c489c51b4706bcd)<br><sub>[<b>v1.2.5</b> refined network isolation]</sub><br>
-*block sideloaded app revocations*
+*block sideloaded app revocations via dns*
+- includes multiple dns options
+- network isolation (turns off wifi, data, and vpns/turns on airplane mode to assist the dns)
 
 ## platforms
 
