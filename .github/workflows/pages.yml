@@ -35,6 +35,40 @@ jobs:
             );
           '
 
+      - name: save png badges for ios 6
+        run: |
+          node -e '
+            const fs = require("fs");
+
+            (async () => {
+              let page = fs.readFileSync("index.html", "utf8");
+              const re = /<img src="(https:\/\/img\.shields\.io\/[^"]+)"/g;
+              const found = [...page.matchAll(re)];
+              fs.mkdirSync("badges", { recursive: true });
+
+              for (let i = 0; i < found.length; i++) {
+                const tag = found[i][0];
+                const url = found[i][1]
+                  .replace(/&amp;/g, "&")
+                  .replace("img.shields.io", "raster.shields.io");
+                const res = await fetch(url);
+                const type = res.headers.get("content-type") || "";
+
+                if (!res.ok || !type.includes("image/png")) {
+                  console.log("::warning::no png for badge " + i + " (" + res.status + ")");
+                  continue;
+                }
+
+                const file = "badges/" + i + ".png";
+                fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+                page = page.replace(tag, () => tag + " data-png=\"" + file + "\"");
+                console.log("saved " + file);
+              }
+
+              fs.writeFileSync("index.html", page);
+            })();
+          '
+
       - name: see main page repo
         uses: actions/checkout@v4
         with:
