@@ -61,7 +61,7 @@
   <script>
     var box = document.getElementById("frame");
 
-    fetch("readme.md")
+    fetch("README.md")
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
         return r.text();
@@ -70,7 +70,7 @@
         box.innerHTML = marked.parse(md);
       })
       .catch(function () {
-        box.innerHTML = 'couldn’t load the page. <a href="readme.md">open the readme</a>';
+        box.innerHTML = 'couldn’t load the page. <a href="README.md">open README.md</a>';
       });
   </script>
 </body>
