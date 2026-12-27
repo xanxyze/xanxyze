@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout profile repository
+      - name: see profile repo
         uses: actions/checkout@v4
 
-      - name: Put README into the template
+      - name: put README.md in page template
         run: |
           npx -y marked@12.0.2 -i README.md -o /tmp/body.html
 
@@ -26,7 +26,7 @@ jobs:
             const page = fs.readFileSync("index.html", "utf8");
 
             if (!page.includes("<!--content-->")) {
-              throw new Error("Could not find <!--content--> in index.html");
+              throw new Error("no <!--content--> in index.html");
             }
 
             fs.writeFileSync(
@@ -35,7 +35,7 @@ jobs:
             );
           '
 
-      - name: Checkout GitHub Pages repository
+      - name: see main page repo
         uses: actions/checkout@v4
         with:
           repository: xanxyze/xanxyze.github.io
@@ -43,7 +43,7 @@ jobs:
           path: published
           ref: main
 
-      - name: Publish website
+      - name: push updates
         run: |
           rsync -av --delete \
             --exclude='.git' \
@@ -59,8 +59,8 @@ jobs:
           git add -A
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update profile website"
+            git commit -m "update page"
             git push origin main
           else
-            echo "No website changes to publish."
+            echo "no updates to push"
           fi
