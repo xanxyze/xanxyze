@@ -1,3 +1,4 @@
+
 name: build page
 
 on:
@@ -7,19 +8,16 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
 
-      - name: put README into the template
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Put README into the template
         run: |
           npx -y marked@12.0.2 -i README.md -o /tmp/body.html
           node -e '
@@ -29,9 +27,25 @@ jobs:
             fs.writeFileSync("index.html", page.replace("<!--content-->", () => body));
           '
 
-      - uses: actions/upload-pages-artifact@v3
+      - name: Checkout GitHub Pages repository
+        uses: actions/checkout@v4
         with:
-          path: .
+          repository: xanxyze/xanxyze.github.io
+          token: ${{ secrets.PAGES_DEPLOY_TOKEN }}
+          path: published
+          ref: main
 
-      - id: deploy
-        uses: actions/deploy-pages@v4
+      - name: Publish website
+        run: |
+          rsync -av --delete --exclude='.git' ./ published/
+
+          cd published
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update profile website"
+            git push origin main
+          fi
