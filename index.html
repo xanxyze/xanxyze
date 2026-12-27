@@ -319,12 +319,24 @@
 
       apply(root.getAttribute("data-choice"));
 
+      function badges(old) {
+        var imgs = document.querySelectorAll("#frame img[data-png]");
+        for (var i = 0; i < imgs.length; i++) {
+          var img = imgs[i];
+          if (!img.getAttribute("data-svg")) img.setAttribute("data-svg", img.getAttribute("src"));
+          img.style.height = old ? "28px" : "";
+          img.setAttribute("src", img.getAttribute(old ? "data-png" : "data-svg"));
+        }
+      }
+      badges(root.className === "old");
+
       var mode = document.getElementById("mode");
       mode.setAttribute("aria-pressed", root.className === "old");
       mode.addEventListener("click", function () {
         var on = root.className !== "old";
         root.className = on ? "old" : "";
         mode.setAttribute("aria-pressed", on);
+        badges(on);
         try { localStorage.setItem("ios6", on ? "1" : "0"); } catch (e) {}
       }, false);
 
