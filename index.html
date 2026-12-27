@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>@xanxyze</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fff5f8;
+      --card: #ffffff;
+      --text: #222222;
+      --pink: #ff1493;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111014;
+        --card: #1b1a20;
+        --text: #eeeeee;
+      }
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    #frame {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px;
+      background: var(--card);
+      border: 2px solid var(--pink);
+      border-radius: 12px;
+      overflow-wrap: break-word;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    a {
+      color: var(--pink);
+    }
+  </style>
+</head>
+<body>
+  <main id="frame">loading…</main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script>
+    var box = document.getElementById("frame");
+
+    fetch("readme.md")
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      })
+      .then(function (md) {
+        box.innerHTML = marked.parse(md);
+      })
+      .catch(function () {
+        box.innerHTML = 'couldn’t load the page. <a href="readme.md">open the readme</a>';
+      });
+  </script>
+</body>
+</html>
