@@ -49,7 +49,6 @@ jobs:
             --exclude='.git' \
             --exclude='.github' \
             --exclude='published' \
-            --exclude='xanxyze' \
             --exclude='LICENSE' \
             ./ published/
 
