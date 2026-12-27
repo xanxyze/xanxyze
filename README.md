@@ -31,7 +31,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 - rounder corners lol
 - updated workflow to push from profile repo to page
 
-***running legacy ios mode v1.0.0*** <sub><b><a href="https://github.com/xanxyze/xanxyze/releases">learn more</a></b></sub>
+***running legacy ios mode:*** <sub>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">more</a></b></sub>
 
 ## platforms
 
