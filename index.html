@@ -97,6 +97,11 @@
       max-width: 100%;
     }
 
+    sub {
+      display: inline-block;
+      line-height: 1.4;
+    }
+
     a {
       color: var(--pink);
     }
@@ -181,7 +186,6 @@
       stroke-linejoin: round;
     }
 
-    /* iOS 6 WebKit: same design without variables, flexbox, max() or env() */
     main, nav { display: block; }
     html.old { background: #c9dcf5 -webkit-linear-gradient(top, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%); }
     html.old body { color: #222222; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
@@ -277,6 +281,7 @@
         right: 16px;
       }
     }
+
     html.old *,
     html.old *:before,
     html.old *:after {
