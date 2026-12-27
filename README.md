@@ -19,7 +19,10 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 - includes multiple dns options
 - network isolation (turns off wifi, data, and vpns/turns on airplane mode to assist the dns)
 
-### xanxyze.github.io<sub>[<b>12/27/26</b> design updates]</sub><br>
+### xanxyze.github.io
+
+[![visit](https://img.shields.io/badge/visit-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1nbG9iZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiID4gPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIC8%2BIDxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIiAvPiA8cGF0aCBkPSJNMiAxMmgyMCIgLz4gPC9zdmc%2B)](https://xanxyze.github.io/)
+<br><sub>[<b>12/27/26</b> design updates]</sub><br>
 *what's new...*
 - added theme switcher (manual light will not work on ios 27 adaptive dark mode)
 - dawn/dusk sky backgrounds for light/dark themes
