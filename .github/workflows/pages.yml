@@ -1,3 +1,4 @@
+
 name: build page
 
 on:
@@ -65,13 +66,12 @@ jobs:
 
       - name: sync protected files
         run: |
-          mkdir -p published/ico
-
-          rsync -av --delete ico/ published/ico/
-
-          cp 404.html published/404.html
-          cp index.html published/index.html
-          cp README.md published/README.md
+          rsync -av --delete \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='published' \
+            --exclude='LICENSE' \
+            ./ published/
 
       - name: commit and push updates
         env:
@@ -82,7 +82,7 @@ jobs:
           git config user.name "xanxyze-deployer[bot]"
           git config user.email "${APP_ID}+xanxyze-deployer[bot]@users.noreply.github.com"
 
-          git add -- ico/ 404.html index.html README.md
+          git add -A
 
           if ! git diff --cached --quiet; then
             git commit -m "update page"
