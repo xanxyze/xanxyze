@@ -1,4 +1,3 @@
-
 name: build page
 
 on:
@@ -20,11 +19,20 @@ jobs:
       - name: Put README into the template
         run: |
           npx -y marked@12.0.2 -i README.md -o /tmp/body.html
+
           node -e '
             const fs = require("fs");
             const body = fs.readFileSync("/tmp/body.html", "utf8");
             const page = fs.readFileSync("index.html", "utf8");
-            fs.writeFileSync("index.html", page.replace("<!--content-->", () => body));
+
+            if (!page.includes("<!--content-->")) {
+              throw new Error("Could not find <!--content--> in index.html");
+            }
+
+            fs.writeFileSync(
+              "index.html",
+              page.replace("<!--content-->", () => body)
+            );
           '
 
       - name: Checkout GitHub Pages repository
@@ -37,9 +45,14 @@ jobs:
 
       - name: Publish website
         run: |
-          rsync -av --delete --exclude='.git' ./ published/
+          rsync -av --delete \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='published' \
+            ./ published/
 
           cd published
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -48,4 +61,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Update profile website"
             git push origin main
+          else
+            echo "No website changes to publish."
           fi
