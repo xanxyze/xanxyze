@@ -1,0 +1,49 @@
+name: protect page paths
+
+on:
+  pull_request_target:
+    branches: [main]
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - ready_for_review
+
+permissions:
+  pull-requests: read
+
+jobs:
+  protected-paths:
+    name: protected-paths
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: reject protected path changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+
+          files="$(gh api --paginate \
+            "repos/${REPOSITORY}/pulls/${PR_NUMBER}/files" \
+            --jq '.[] | [.filename, (.previous_filename // "")] | .[]')"
+
+          blocked=0
+
+          while IFS= read -r file; do
+            case "$file" in
+              ico/*|404.html|index.html|README.md)
+                echo "::error::protected path cannot be modified: $file"
+                blocked=1
+                ;;
+            esac
+          done <<< "$files"
+
+          if [ "$blocked" -ne 0 ]; then
+            echo "protected page paths are deployment-only"
+            exit 1
+          fi
+
+          echo "validated"
