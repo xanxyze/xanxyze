@@ -319,26 +319,12 @@
 
       apply(root.getAttribute("data-choice"));
 
-      function badges(old) {
-        var from = old ? "//img.shields.io/" : "//raster.shields.io/";
-        var to = old ? "//raster.shields.io/" : "//img.shields.io/";
-        var imgs = document.querySelectorAll("#frame img");
-        for (var i = 0; i < imgs.length; i++) {
-          var src = imgs[i].getAttribute("src");
-          if (src.indexOf(from) === -1) continue;
-          imgs[i].style.height = old ? "28px" : "";
-          imgs[i].setAttribute("src", src.replace(from, to));
-        }
-      }
-      badges(root.className === "old");
-
       var mode = document.getElementById("mode");
       mode.setAttribute("aria-pressed", root.className === "old");
       mode.addEventListener("click", function () {
         var on = root.className !== "old";
         root.className = on ? "old" : "";
         mode.setAttribute("aria-pressed", on);
-        badges(on);
         try { localStorage.setItem("ios6", on ? "1" : "0"); } catch (e) {}
       }, false);
 
