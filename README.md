@@ -12,7 +12,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 - bring a gif matching your device resolution!<br>
 <sub>*only tested on original ipad mini, ios 6.1.3. feedback welcome — contact me on the platforms below.</sub>
 
-[Download Latest](https://github.com/xanxyze/lsgif/releases/latest/download/lsgif.deb)
+[***download latest***](https://github.com/xanxyze/lsgif/releases/latest/download/lsgif.deb)
 
 ### shortcuts
 
