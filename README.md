@@ -5,18 +5,18 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 
 ### legacy ios
 
-[![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif)<sup><— these are buttons!</sup><br><sup>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/lsgif/releases) for more]</sup><br>
+[![lsgif for ios 6](https://img.shields.io/badge/lsgif_for_ios_6-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif) <sup><— these are buttons!</sup><br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/lsgif/releases) for more]</sub><br>
 *get gifs on your lock screen with this .deb theme (requires winterboard)*
 - supports ios 2-6*
 - supports iphone, ipod touch, and adapted to both rotations on ipad*
 - bring a gif matching your device resolution!<br>
-<sup>*only tested on original ipad mini, ios 6.1.3. feedback welcome — contact me on the platforms below.</sup>
+<sub>*only tested on original ipad mini, ios 6.1.3. feedback welcome — contact me on the platforms below.</sub>
 
 [***download latest***](https://github.com/xanxyze/lsgif/releases/latest/download/lsgif.deb)
 
 ### shortcuts
 
-[![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zaGllbGQtY2hlY2siIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0yMCAxM2MwIDUtMy41IDcuNS03LjY2IDguOTVhMSAxIDAgMCAxLS42Ny0uMDFDNy41IDIwLjUgNCAxOCA0IDEzVjZhMSAxIDAgMCAxIDEtMWMyIDAgNC41LTEuMiA2LjI0LTIuNzJhMS4xNyAxLjE3IDAgMCAxIDEuNTIgMEMxNC41MSAzLjgxIDE3IDUgMTkgNWExIDEgMCAwIDEgMSAxeiIgLz4gPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIgLz4gPC9zdmc%2B)](https://www.icloud.com/shortcuts/bb50e8b444284c349c489c51b4706bcd)<br><sup>[<b>v1.2.5</b> refined network isolation]</sup><br>
+[![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zaGllbGQtY2hlY2siIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0yMCAxM2MwIDUtMy41IDcuNS03LjY2IDguOTVhMSAxIDAgMCAxLS42Ny0uMDFDNy41IDIwLjUgNCAxOCA0IDEzVjZhMSAxIDAgMCAxIDEtMWMyIDAgNC41LTEuMiA2LjI0LTIuNzJhMS4xNyAxLjE3IDAgMCAxIDEuNTIgMEMxNC41MSAzLjgxIDE3IDUgMTkgNWExIDEgMCAwIDEgMSAxeiIgLz4gPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIgLz4gPC9zdmc%2B)](https://www.icloud.com/shortcuts/bb50e8b444284c349c489c51b4706bcd)<br><sub>[<b>v1.2.5</b> refined network isolation]</sub><br>
 *block sideloaded app revocations via dns*
 - includes multiple dns options
 - network isolation (turns off wifi, data, and vpns/turns on airplane mode to assist the dns)
@@ -24,7 +24,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 ### xanxyze.github.io
 
 [![visit](https://img.shields.io/badge/-FF1493?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1leHRlcm5hbC1saW5rIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iLTMuNDcgLTAuNzUgMjUuNDUgMjUuNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNSAzaDZ2NiIgLz4gPHBhdGggZD0iTTEwIDE0IDIxIDMiIC8%2BIDxwYXRoIGQ9Ik0xOCAxM3Y2YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjhhMiAyIDAgMCAxIDItMmg2IiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
-<br><sup>[<b>12/27/26</b> design and workflow updates]</sup><br>
+<br><sub>[<b>12/27/26</b> design and workflow updates]</sub><br>
 *what's new...*
 - added theme switcher (manual light will not work on ios 27.3+ adaptive dark mode)
 - dawn/dusk sky backgrounds for light/dark themes
