@@ -1,3 +1,5 @@
+> note: as of 12/26/26, i have begun rebranding multiple projects, and moving from hosting on routinehub to here for a more streamlined experience.
+
 ### amin 💫
 legacy ios, shortcuts, and full-stack dev • 1000+ total shortcut downloads on routinehub
 
