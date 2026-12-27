@@ -16,14 +16,14 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 
 ### shortcuts
 
-[![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IndoaXRlIj48cGF0aCBkPSJNMjA4LDQwSDQ4QTE2LDE2LDAsMCwwLDMyLDU2djU2YzAsNTIuNzIsMjUuNTIsODQuNjcsNDYuOTMsMTAyLjE5LDIzLjA2LDE4Ljg2LDQ2LDI1LjI2LDQ3LDI1LjUzYTgsOCwwLDAsMCw0LjIsMGMxLS4yNywyMy45MS02LjY3LDQ3LTI1LjUzQzE5OC40OCwxOTYuNjcsMjI0LDE2NC43MiwyMjQsMTEyVjU2QTE2LDE2LDAsMCwwLDIwOCw0MFptMCw3MmMwLDM3LjA3LTEzLjY2LDY3LjE2LTQwLjYsODkuNDJBMTI5LjMsMTI5LjMsMCwwLDEsMTI4LDIyMy42MmExMjguMjUsMTI4LjI1LDAsMCwxLTM4LjkyLTIxLjgxQzYxLjgyLDE3OS41MSw0OCwxNDkuMyw0OCwxMTJsMC01NiwxNjAsMFpNODIuMzQsMTQxLjY2YTgsOCwwLDAsMSwxMS4zMi0xMS4zMkwxMTIsMTQ4LjY5bDUwLjM0LTUwLjM1YTgsOCwwLDAsMSwxMS4zMiwxMS4zMmwtNTYsNTZhOCw4LDAsMCwxLTExLjMyLDBaIi8+PC9zdmc+)](https://www.icloud.com/shortcuts/bb50e8b444284c349c489c51b4706bcd)<br><sub>[<b>v1.2.5</b> refined network isolation]</sub><br>
+[![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDIyczgtNCA4LTEwVjVsLTgtMy04IDN2N2MwIDYgOCAxMCA4IDEwIi8+PHBhdGggZD0ibTkgMTIgMiAyIDQtNCIvPjwvc3ZnPg==)](https://www.icloud.com/shortcuts/bb50e8b444284c349c489c51b4706bcd)<br><sub>[<b>v1.2.5</b> refined network isolation]</sub><br>
 *block sideloaded app revocations via dns*
 - includes multiple dns options
 - network isolation (turns off wifi, data, and vpns/turns on airplane mode to assist the dns)
 
 ### xanxyze.github.io
 
-[![visit](https://img.shields.io/badge/-FF1493?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IndoaXRlIj48cGF0aCBkPSJNMjI0LDEwNGE4LDgsMCwwLDEtMTYsMFY1OS4zMmwtNjYuMzMsNjYuMzRhOCw4LDAsMCwxLTExLjMyLTExLjMyTDE5Ni42OCw0OEgxNTJhOCw4LDAsMCwxLDAtMTZoNjRhOCw4LDAsMCwxLDgsOFptLTQwLDI0YTgsOCwwLDAsMC04LDh2NzJINDhWODBoNzJhOCw4LDAsMCwwLDAtMTZINDhBMTYsMTYsMCwwLDAsMzIsODBWMjA4YTE2LDE2LDAsMCwwLDE2LDE2SDE3NmExNiwxNiwwLDAsMCwxNi0xNlYxMzZBOCw4LDAsMCwwLDE4NCwxMjhaIi8+PC9zdmc+)](https://xanxyze.github.io/)
+[![visit](https://img.shields.io/badge/-FF1493?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE1IDNoNnY2Ii8+PHBhdGggZD0iTTEwIDE0IDIxIDMiLz48cGF0aCBkPSJNMTggMTN2NmEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY4YTIgMiAwIDAgMSAyLTJoNiIvPjwvc3ZnPg==)](https://xanxyze.github.io/)
 <br><sub>[<b>12/27/26</b> design and workflow updates]</sub><br>
 *what's new...*
 - added theme switcher (manual light will not work on ios 27.3+ adaptive dark mode)
@@ -50,7 +50,7 @@ running [legacy ios mode v1.0.0](https://github.com/xanxyze/xanxyze/releases)
 [![php](https://img.shields.io/badge/php-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=php&logoColor=white)](https://xanxyze.github.io/)
 
 [![machine learning / tensorflow](https://img.shields.io/badge/machine_learning_%2F_tensorflow-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tensorflow&logoColor=white)](https://xanxyze.github.io/)
-[![shortcuts stuff](https://img.shields.io/badge/shortcuts_stuff-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IndoaXRlIj48cGF0aCBkPSJNMjE1Ljc5LDExOC4xN2E4LDgsMCwwLDAtNS01LjY2TDE1My4xOCw5MC45bDE0LjY2LTczLjMzYTgsOCwwLDAsMC0xMy42OS03bC0xMTIsMTIwYTgsOCwwLDAsMCwzLDEzbDU3LjYzLDIxLjYxTDg4LjE2LDIzOC40M2E4LDgsMCwwLDAsMTMuNjksN2wxMTItMTIwQTgsOCwwLDAsMCwyMTUuNzksMTE4LjE3Wk0xMDkuMzcsMjE0bDEwLjQ3LTUyLjM4YTgsOCwwLDAsMC01LTkuMDZMNjIsMTMyLjcxbDg0LjYyLTkwLjY2TDEzNi4xNiw5NC40M2E4LDgsMCwwLDAsNSw5LjA2bDUyLjgsMTkuOFoiLz48L3N2Zz4=)](https://xanxyze.github.io/)
+[![shortcuts stuff](https://img.shields.io/badge/shortcuts_stuff-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEzIDIgMyAxNGg5bC0xIDggMTAtMTJoLTlsMS04eiIvPjwvc3ZnPg==)](https://xanxyze.github.io/)
 
 # make this
 
