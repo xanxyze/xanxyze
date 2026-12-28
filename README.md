@@ -1,4 +1,4 @@
-### amin 💫
+### hi this is amin
 legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downloads)
 
 # projects
