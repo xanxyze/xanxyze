@@ -95,6 +95,15 @@
 
     img {
       max-width: 100%;
+      height: auto;
+    }
+
+    #frame img {
+      border-radius: 8px;
+    }
+
+    #frame img:not([data-png]):not([src*="shields.io"]) {
+      border-radius: 16px;
     }
 
     sub {
