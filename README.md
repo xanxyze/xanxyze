@@ -40,7 +40,7 @@ my page<br>
 
 **legacy ios mode ***on*****
 <a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="on" src="https://github.com/user-attachments/assets/6bed4ed1-2df6-4a81-a33d-88d8ba80fa52" /></a>
-- beautiful, functional, and identical to modern webkit
+- beautiful, functional — identical to modern webkit
 
 ## platforms
 
