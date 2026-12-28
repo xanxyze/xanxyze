@@ -35,10 +35,12 @@ my page<br>
 *running ***legacy ios mode***:* <sup>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">releases</a></b></sup>
 
 **legacy ios mode off**
-<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="off" src="https://github.com/user-attachments/assets/6ab82498-a390-4994-8729-de53fbbd4685" /></a>
+<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="off" src="https://github.com/user-attachments/assets/981cd540-a0d9-4486-abf2-5b651f4c2b90" /></a>
+- ugly
 
 ***legacy ios mode on***
-<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="on" src="https://github.com/user-attachments/assets/5205e61d-22e2-4757-a53f-407b4d8b465a" /></a>
+<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="on" src="https://github.com/user-attachments/assets/6bed4ed1-2df6-4a81-a33d-88d8ba80fa52" /></a>
+- beautiful and identical to modern webkit
 
 ## platforms
 
