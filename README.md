@@ -24,7 +24,7 @@ legacy ios, shortcuts, and full-stack dev • formerly on routinehub (1k+ downlo
 ### xanxyze.github.io
 
 [![visit](https://img.shields.io/badge/-FF1493?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1leHRlcm5hbC1saW5rIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iLTMuNDcgLTAuNzUgMjUuNDUgMjUuNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNSAzaDZ2NiIgLz4gPHBhdGggZD0iTTEwIDE0IDIxIDMiIC8%2BIDxwYXRoIGQ9Ik0xOCAxM3Y2YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjhhMiAyIDAgMCAxIDItMmg2IiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
-<br><sub>[<b>12/27/26</b> design and workflow updates]</sub><br>
+<br><sub>[<b>12/27/26</b> design and workflow updates • pics updated 12/27/26]</sub><br>
 my page<br>
 *what's new?*
 - added theme switcher (manual light will not work on ios 27.3+ adaptive dark mode)
