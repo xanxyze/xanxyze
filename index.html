@@ -105,18 +105,22 @@
       border-radius: 8px;
     }
 
-    #frame img:not([data-png]):not([src*="shields.io"]) {
+    #frame .shot {
       display: block;
       margin: 12px 0 0;
-      -webkit-box-sizing: border-box;
-      box-sizing: border-box;
       border: 1px solid #ffb6c1;
       border-color: var(--shot-line);
       border-radius: 10px;
     }
 
-    html.old[data-theme="dark"] #frame img:not([data-png]):not([src*="shields.io"]) {
+    html.old[data-theme="dark"] #frame .shot {
       border-color: rgba(255, 182, 193, .35);
+    }
+
+    #frame .shot img {
+      display: block;
+      width: 100%;
+      border-radius: 9px;
     }
 
     #frame h3, #frame h4 {
@@ -381,6 +385,14 @@
         }
       }
       badges(root.className === "old");
+
+      var shots = document.querySelectorAll('#frame img:not([data-png]):not([src*="shields.io"])');
+      for (var s = 0; s < shots.length; s++) {
+        var box = document.createElement("span");
+        box.className = "shot";
+        shots[s].parentNode.insertBefore(box, shots[s]);
+        box.appendChild(shots[s]);
+      }
 
       var mode = document.getElementById("mode");
       mode.setAttribute("aria-pressed", root.className === "old");
