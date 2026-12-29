@@ -2,7 +2,6 @@
 depending on where you found me, this might differ from my other aesthetics. i make stuff on legacy ios, shortcuts, and i do websites as well. formerly on routinehub (1k+ downloads) — the site has become too cluttered now.
 
 # projects
-<sub>note: legacy ios mode may experience some difficulties loading content, and some styling may be improper. a fix is being worked on.
 
 ### legacy ios
 
@@ -36,6 +35,7 @@ depending on where you found me, this might differ from my other aesthetics. i m
 ---
 
 ### xanxyze.github.io
+<sub>note: legacy ios mode may experience some difficulties loading content, and some styling may be improper. a fix is being worked on.
 
 [![visit](https://img.shields.io/badge/-FF1493?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1leHRlcm5hbC1saW5rIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iLTMuNDcgLTAuNzUgMjUuNDUgMjUuNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNSAzaDZ2NiIgLz4gPHBhdGggZD0iTTEwIDE0IDIxIDMiIC8%2BIDxwYXRoIGQ9Ik0xOCAxM3Y2YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjhhMiAyIDAgMCAxIDItMmg2IiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
 <br><sub>[<b>12/27/26</b> design and workflow updates • pics updated 12/27/26]</sub><br>
