@@ -37,7 +37,6 @@ depending on where you found me, this might differ from my other aesthetics. i m
 
 [![apple threat notification](https://img.shields.io/badge/apple_threat_notification-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgY2xhc3M9Imx1Y2lkZSBsdWNpZGUtbWVzc2FnZS1zcXVhcmUtZXhjbGFtYXRpb24tcG9pbnQgcHJldmlldy1pY29uIj48cGF0aCBkPSJNMjIgMTdhMiAyIDAgMCAxLTIgMkg2LjgyOGEyIDIgMCAwIDAtMS40MTQuNTg2bC0yLjIwMiAyLjIwMkEuNzEuNzEgMCAwIDEgMiAyMS4yODZWNWEyIDIgMCAwIDEgMi0yaDE2YTIgMiAwIDAgMSAyIDJ6Ii8+PHBhdGggZD0iTTEyIDE1aC4wMSIvPjxwYXRoIGQ9Ik0xMiA3djQiLz48L3N2Zz4=)](https://www.icloud.com/shortcuts/0c5ef17d08144f42a1b37945ea1b8366)<br><sub>[<b>v1.0.0</b> don’t think this needs any further updates]</sub><br>
 *simulate the apple threat notification on-device push notification*
-- self-explanatory, very simple and straightforward
 
 <img width="800" height="296" alt="notification" src="https://github.com/user-attachments/assets/858116e2-d3b2-4c33-bc15-785a5eba71ba" />
 
