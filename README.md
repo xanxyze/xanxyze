@@ -2,6 +2,7 @@
 depending on where you found me, this might differ from my other aesthetics. i make stuff on legacy ios, shortcuts, and i do websites as well. formerly on routinehub (1k+ downloads) — the site has become too cluttered now.
 
 # projects
+<sub>note: legacy ios mode may experience some difficulties loading content, and some styling may be improper. a fix is being worked on.
 
 ### legacy ios
 
