@@ -459,29 +459,32 @@
   </script>
   <script>
     (function () {
-      var tapCount = 0;
-      var meowEl = null;
+      var taps = 0;
+      var timer = null;
+      var original = null;
   
       document.addEventListener("click", function (event) {
-        var firstH3 = document.querySelector("#frame h3") || document.querySelector("h3");
-        if (!firstH3 || !firstH3.contains(event.target)) return;
+        var h3 = document.querySelector("#frame h3") || document.querySelector("h3");
+        if (!h3 || !h3.contains(event.target)) return;
   
-        tapCount++;
+        taps++;
+        if (taps < 3) return;
+        taps = 0;
   
-        if (tapCount % 6 === 3) {
-          if (!meowEl) {
-            meowEl = document.createElement("sub");
-            meowEl.className = "meow";
-            meowEl.textContent = " meow!";
-            meowEl.style.cssText = "color:#ff0000;font-size:75%;vertical-align:sub;line-height:1;margin:0;padding:0;";
-            firstH3.appendChild(meowEl);
-          }
-        } else if (tapCount % 6 === 0) {
-          if (meowEl && meowEl.parentNode) {
-            meowEl.parentNode.removeChild(meowEl);
-            meowEl = null;
-          }
+        if (timer) clearTimeout(timer);
+        if (original === null) {
+          original = { html: h3.innerHTML, color: h3.style.color };
         }
+  
+        h3.textContent = "meow";
+        h3.style.color = "#ff0000";
+  
+        timer = setTimeout(function () {
+          h3.innerHTML = original.html;
+          h3.style.color = original.color;
+          original = null;
+          timer = null;
+        }, 3000);
       }, false);
     })();
   </script>
