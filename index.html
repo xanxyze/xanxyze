@@ -461,24 +461,20 @@
     (function () {
       var tapCount = 0;
       var meowEl = null;
-
+  
       document.addEventListener("click", function (event) {
         var firstH3 = document.querySelector("#frame h3") || document.querySelector("h3");
         if (!firstH3 || !firstH3.contains(event.target)) return;
-
+  
         tapCount++;
-
+  
         if (tapCount % 6 === 3) {
           if (!meowEl) {
             meowEl = document.createElement("sub");
             meowEl.className = "meow";
-            meowEl.textContent = "meow!";
+            meowEl.textContent = " meow!";
             meowEl.style.color = "#ff0000";
-            if (firstH3.nextSibling) {
-              firstH3.parentNode.insertBefore(meowEl, firstH3.nextSibling);
-            } else {
-              firstH3.parentNode.appendChild(meowEl);
-            }
+            firstH3.appendChild(meowEl);
           }
         } else if (tapCount % 6 === 0) {
           if (meowEl && meowEl.parentNode) {
