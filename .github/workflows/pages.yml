@@ -35,39 +35,81 @@ jobs:
             );
           '
 
-      - name: save png badges for ios 6
+      - name: host all images
         run: |
-          node -e '
-            const fs = require("fs");
+          node <<'EOF'
+          const fs = require("fs");
+          const crypto = require("crypto");
+          const { execFileSync } = require("child_process");
 
-            (async () => {
-              let page = fs.readFileSync("index.html", "utf8");
-              const re = /<img src="(https:\/\/img\.shields\.io\/[^"]+)"/g;
-              const found = [...page.matchAll(re)];
-              fs.mkdirSync("badges", { recursive: true });
-
-              for (let i = 0; i < found.length; i++) {
-                const tag = found[i][0];
-                const url = found[i][1]
-                  .replace(/&amp;/g, "&")
-                  .replace("img.shields.io", "raster.shields.io");
+          async function get(url) {
+            for (let attempt = 1; attempt <= 3; attempt++) {
+              try {
                 const res = await fetch(url);
-                const type = res.headers.get("content-type") || "";
-
-                if (!res.ok || !type.includes("image/png")) {
-                  console.log("::warning::no png for badge " + i + " (" + res.status + ")");
-                  continue;
+                if (res.ok) {
+                  return {
+                    type: res.headers.get("content-type") || "",
+                    data: Buffer.from(await res.arrayBuffer())
+                  };
                 }
+              } catch (e) {}
+              await new Promise((done) => setTimeout(done, attempt * 2000));
+            }
+            throw new Error("could not download " + url);
+          }
 
-                const file = "badges/" + i + ".png";
-                fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()));
-                page = page.replace(tag, () => tag + " data-png=\"" + file + "\"");
-                console.log("saved " + file);
+          const hash = (text) => crypto.createHash("sha1").update(text).digest("hex").slice(0, 12);
+
+          async function badge(tag, url) {
+            const svg = await get(url);
+            const png = await get(url.replace("img.shields.io", "raster.shields.io"));
+            if (!png.type.includes("image/png")) throw new Error("no png for " + url);
+            const name = "badges/" + hash(url);
+            fs.writeFileSync(name + ".svg", svg.data);
+            fs.writeFileSync(name + ".png", png.data);
+            const head = svg.data.toString().match(/<svg[^>]*>/)[0];
+            const width = head.match(/ width="([\d.]+)"/)[1];
+            const height = head.match(/ height="([\d.]+)"/)[1];
+            const alt = (tag.match(/ alt="([^"]*)"/) || [null, ""])[1];
+            return `<img class="badge" src="${name}.png" srcset="${name}.svg 1x" width="${width}" height="${height}" alt="${alt}">`;
+          }
+
+          async function picture(tag, url) {
+            const file = await get(url);
+            const kind = file.type.split("/")[1].split(";")[0];
+            let name = "media/" + hash(url) + "." + (kind === "jpeg" ? "jpg" : kind);
+            fs.writeFileSync(name, file.data);
+            if (kind === "png" || kind === "jpeg") {
+              const small = "media/" + hash(url) + "-small.jpg";
+              execFileSync("convert", [name, "-resize", "800x>", "-strip", "-quality", "80", small]);
+              fs.unlinkSync(name);
+              name = small;
+            }
+            return tag.replace(/ src="[^"]*"/, () => ` src="${name}"`);
+          }
+
+          (async () => {
+            let page = fs.readFileSync("index.html", "utf8");
+            fs.mkdirSync("badges", { recursive: true });
+            fs.mkdirSync("media", { recursive: true });
+            const tags = [...new Set(page.match(/<img\b[^>]*\ssrc="https?:[^"]*"[^>]*>/g) || [])];
+
+            await Promise.all(tags.map(async (tag) => {
+              const url = tag.match(/ src="([^"]*)"/)[1].replace(/&amp;/g, "&");
+              try {
+                const next = url.startsWith("https://img.shields.io/")
+                  ? await badge(tag, url)
+                  : await picture(tag, url);
+                page = page.split(tag).join(next);
+              } catch (e) {
+                console.log("::warning::" + e.message);
               }
+            }));
 
-              fs.writeFileSync("index.html", page);
-            })();
-          '
+            fs.writeFileSync("index.html", page);
+            console.log("hosted " + tags.length + " images");
+          })();
+          EOF
 
       - name: see main page repo
         uses: actions/checkout@v4
