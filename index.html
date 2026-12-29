@@ -395,14 +395,20 @@
         }
       }
 
-      function example(img) {
+      function example(img, startOpen) {
         var box = wrap(img);
         var row = document.createElement("span");
         var link = document.createElement("a");
         row.className = "example";
         link.href = "#";
-        link.innerHTML = "<strong><em>view example</em></strong>";
-        box.style.display = "none";
+        if (startOpen) {
+          load(img);
+          box.style.display = "block";
+          link.innerHTML = "<strong><em>hide example</em></strong>";
+        } else {
+          box.style.display = "none";
+          link.innerHTML = "<strong><em>view example</em></strong>";
+        }
         box.parentNode.insertBefore(row, box);
         row.appendChild(link);
         link.addEventListener("click", function (event) {
@@ -423,10 +429,9 @@
       }
       for (var s = 0; s < sections.length; s++) {
         if (sections[s].length === 1) {
-          load(sections[s][0]);
-          wrap(sections[s][0]);
+          example(sections[s][0], true);
         } else {
-          for (var p = 0; p < sections[s].length; p++) example(sections[s][p]);
+          for (var p = 0; p < sections[s].length; p++) example(sections[s][p], false);
         }
       }
 
