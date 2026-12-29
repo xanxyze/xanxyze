@@ -14,6 +14,15 @@ depending on where you found me, this might differ from my other aesthetics. i m
 
 [***download latest***](https://github.com/xanxyze/lsgif/releases/latest/download/lsgif.deb)
 
+---
+
+[![roundthecorner](https://img.shields.io/badge/roundthecorner-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zcXVpcmNsZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiID4gPHBhdGggZD0iTTEyIDNjNy4yIDAgOSAxLjggOSA5cy0xLjggOS05IDktOS0xLjgtOS05IDEuOC05IDktOSIgLz4gPC9zdmc%2B)](https://github.com/xanxyze/roundthecorner)<br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/roundthecorner/releases) for more]</sub><br>
+*rid square icons on ios 6 with this tweak (requires mobilesubstrate)*
+- rounds square app and bookmark icons<br>
+<sub>*only tested on original ipad mini, ios 6.1.3.</sub>
+
+[***download latest***](https://github.com/xanxyze/roundthecorner/releases/latest/download/roundthecorner.deb)
+
 ### shortcuts
 
 [![revokeguard](https://img.shields.io/badge/revokeguard-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zaGllbGQtY2hlY2siIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0yMCAxM2MwIDUtMy41IDcuNS03LjY2IDguOTVhMSAxIDAgMCAxLS42Ny0uMDFDNy41IDIwLjUgNCAxOCA0IDEzVjZhMSAxIDAgMCAxIDEtMWMyIDAgNC41LTEuMiA2LjI0LTIuNzJhMS4xNyAxLjE3IDAgMCAxIDEuNTIgMEMxNC41MSAzLjgxIDE3IDUgMTkgNWExIDEgMCAwIDEgMSAxeiIgLz4gPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIgLz4gPC9zdmc%2B)](https://www.icloud.com/shortcuts/f446dc7e249b4e5cb53d1e0b4600ae6d)<br><sub>[<b>v1.2.5</b> refined network isolation]</sub><br>
