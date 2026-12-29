@@ -19,7 +19,7 @@ depending on where you found me, this might differ from my other aesthetics. i m
 
 <img width="1024" height="768" alt="before/after" src="https://github.com/user-attachments/assets/a7b4f9f5-9f68-4551-ac45-05ca17dd9718" />
 
-<sub>*only tested on original ipad mini, ios 6.1.3.</sub>
+<sub>only tested on original ipad mini, ios 6.1.3.</sub>
 
 [***download latest***](https://github.com/xanxyze/roundthecorner/releases/latest/download/roundthecorner.deb)
 
