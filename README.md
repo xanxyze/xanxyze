@@ -12,6 +12,7 @@ depending on where you found me, this might differ from my other aesthetics. i m
 - bring a gif matching your device resolution!<br>
 <sub>*only tested on original ipad mini, ios 6.1.3. feedback welcome — contact me on the platforms below.</sub>
 
+<img width="1024" height="768" alt="before/after" src="https://github.com/user-attachments/assets/a7b4f9f5-9f68-4551-ac45-05ca17dd9718" />
 [***download latest***](https://github.com/xanxyze/lsgif/releases/latest/download/lsgif.deb)
 
 [![roundthecorner](https://img.shields.io/badge/roundthecorner-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zcXVpcmNsZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiID4gPHBhdGggZD0iTTEyIDNjNy4yIDAgOSAxLjggOSA5cy0xLjggOS05IDktOS0xLjgtOS05IDEuOC05IDktOSIgLz4gPC9zdmc%2B)](https://github.com/xanxyze/roundthecorner)<br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/roundthecorner/releases) for more]</sub><br>
