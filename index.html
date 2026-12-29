@@ -375,18 +375,7 @@
 
       apply(root.getAttribute("data-choice"));
 
-      function badges(old) {
-        var imgs = document.querySelectorAll("#frame img[data-png]");
-        for (var i = 0; i < imgs.length; i++) {
-          var img = imgs[i];
-          if (!img.getAttribute("data-svg")) img.setAttribute("data-svg", img.getAttribute("src"));
-          img.style.height = old ? "28px" : "";
-          img.setAttribute("src", img.getAttribute(old ? "data-png" : "data-svg"));
-        }
-      }
-      badges(root.className === "old");
-
-      var shots = document.querySelectorAll('#frame img:not([data-png]):not([src*="shields.io"])');
+      var shots = document.querySelectorAll('#frame img:not(.badge):not([src*="shields.io"])');
       for (var s = 0; s < shots.length; s++) {
         var box = document.createElement("span");
         box.className = "shot";
@@ -400,19 +389,17 @@
         var on = root.className !== "old";
         root.className = on ? "old" : "";
         mode.setAttribute("aria-pressed", on);
-        badges(on);
         try { localStorage.setItem("ios6", on ? "1" : "0"); } catch (e) {}
       }, false);
 
       var nav = document.getElementById("theme");
+      var scrolled = false;
       function onScroll() {
-        if (window.pageYOffset > 8) {
-          nav.classList.add("scrolled");
-          mode.classList.add("scrolled");
-        } else {
-          nav.classList.remove("scrolled");
-          mode.classList.remove("scrolled");
-        }
+        var now = window.pageYOffset > 8;
+        if (now === scrolled) return;
+        scrolled = now;
+        nav.classList[now ? "add" : "remove"]("scrolled");
+        mode.classList[now ? "add" : "remove"]("scrolled");
       }
       window.addEventListener("scroll", onScroll, { passive: true });
       onScroll();
