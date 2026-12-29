@@ -28,6 +28,10 @@ depending on where you found me, this might differ from my other aesthetics. i m
 - includes multiple dns options
 - network isolation (turns off wifi, data, and vpns/turns on airplane mode to assist the dns)
 
+[![simulate apple threat notification](https://img.shields.io/badge/simulate_apple_threat_notification-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLW1lc3NhZ2Utc3F1YXJlLWV4Y2xhbWF0aW9uLXBvaW50IHByZXZpZXctaWNvbiI+PHBhdGggZD0iTTIyIDE3YTIgMiAwIDAgMS0yIDJINi44MjhhMiAyIDAgMCAwLTEuNDE0LjU4NmwtMi4yMDIgMi4yMDJBLjcxLjcxIDAgMCAxIDIgMjEuMjg2VjVhMiAyIDAgMCAxIDItMmgxNmEyIDIgMCAwIDEgMiAyeiIvPjxwYXRoIGQ9Ik0xMiAxNWguMDEiLz48cGF0aCBkPSJNMTIgN3Y0Ii8+PC9zdmc+)](https://www.icloud.com/shortcuts/d19e1ce103d4424b9c700370c555affa)<br><sub>[<b>v1.0.0</b> don’t think this needs any further updates]</sub><br>
+*simulate the apple threat notification on-device push notification*
+- self-explanatory
+
 ### xanxyze.github.io
 <sub>note: legacy ios mode may experience some difficulties loading content. a fix is being worked on.
 
