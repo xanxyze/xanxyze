@@ -149,6 +149,18 @@
       color: var(--pink);
     }
 
+    hr {
+      height: 0;
+      margin: 24px 0;
+      border: 0;
+      border-top: 1px solid #ffb6c1;
+      border-top-color: var(--shot-line);
+    }
+
+    html.old[data-theme="dark"] hr {
+      border-top-color: rgba(255, 182, 193, .35);
+    }
+
     #theme {
       position: fixed;
       top: calc(env(safe-area-inset-top, 0px) + 16px);
