@@ -457,36 +457,5 @@
       onScroll();
     })();
   </script>
-  <script>
-    (function () {
-      var taps = 0;
-      var timer = null;
-      var original = null;
-  
-      document.addEventListener("click", function (event) {
-        var h3 = document.querySelector("#frame h3") || document.querySelector("h3");
-        if (!h3 || !h3.contains(event.target)) return;
-  
-        taps++;
-        if (taps < 3) return;
-        taps = 0;
-  
-        if (timer) clearTimeout(timer);
-        if (original === null) {
-          original = { html: h3.innerHTML, color: h3.style.color };
-        }
-  
-        h3.textContent = "meow";
-        h3.style.color = "#ff0000";
-  
-        timer = setTimeout(function () {
-          h3.innerHTML = original.html;
-          h3.style.color = original.color;
-          original = null;
-          timer = null;
-        }, 3000);
-      }, false);
-    })();
-  </script>
 </body>
 </html>
