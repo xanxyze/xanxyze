@@ -5,7 +5,7 @@ depending on where you found me, this might differ from my other aesthetics. i m
 
 ### legacy ios
 
-[![lsgif](https://img.shields.io/badge/lsgif-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif) <sup><< these are buttons!</sup><br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/lsgif/releases) for more]</sub><br>
+[![lsgif](https://img.shields.io/badge/lsgif-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1pbWFnZS1wbGF5IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgPiA8cGF0aCBkPSJNMTUgMTUuMDAzYTEgMSAwIDAgMSAxLjUxNy0uODU5bDQuOTk3IDIuOTk3YTEgMSAwIDAgMSAwIDEuNzE4bC00Ljk5NyAyLjk5N2ExIDEgMCAwIDEtMS41MTctLjg2eiIgLz4gPHBhdGggZD0iTTIxIDEyLjE3VjVhMiAyIDAgMCAwLTItMkg1YTIgMiAwIDAgMC0yIDJ2MTRhMiAyIDAgMCAwIDIgMmg2IiAvPiA8cGF0aCBkPSJtNiAyMSA1LTUiIC8%2BIDxjaXJjbGUgY3g9IjkiIGN5PSI5IiByPSIyIiAvPiA8L3N2Zz4%3D)](https://github.com/xanxyze/lsgif) <sup><< these are buttons!</sup><br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/lsgif/releases) for more]</sub><br>
 *get gifs on your ios 6 lock screen with this .deb theme (requires winterboard)*
 - supports ios 2-6*
 - supports iphone, ipod touch, and both rotations on ipad*
@@ -72,7 +72,7 @@ depending on where you found me, this might differ from my other aesthetics. i m
 [![php](https://img.shields.io/badge/php-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=php&logoColor=white)](https://xanxyze.github.io/)
 
 [![machine learning / tensorflow](https://img.shields.io/badge/machine_learning_%2F_tensorflow-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tensorflow&logoColor=white)](https://xanxyze.github.io/)
-[![shortcuts stuff](https://img.shields.io/badge/shortcuts_stuff-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS16YXAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNS45MTQgNGExLjUgMS41IDAgMCAwLTIuNDc0LTEuNTYxbC05IDlBMS41IDEuNSAwIDAgMCA1LjUgMTRoNC4wMDJhLjUuNSAwIDAgMSAuNDcxLjY2Nkw4LjA4NiAyMGExLjUgMS41IDAgMCAwIDIuNDc1IDEuNTZsOS05QTEuNSAxLjUgMCAwIDAgMTguNSAxMGgtMy45OTdhLjUuNSAwIDAgMS0uNDcyLS42Njd6IiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
+[![shortcuts stuff](https://img.shields.io/badge/shortcuts_stuff-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS13b3JrZmxvdyIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiID4gPHJlY3Qgd2lkdGg9IjgiIGhlaWdodD0iOCIgeD0iMyIgeT0iMyIgcng9IjIiIC8%2BIDxwYXRoIGQ9Ik03IDExdjRhMiAyIDAgMCAwIDIgMmg0IiAvPiA8cmVjdCB3aWR0aD0iOCIgaGVpZ2h0PSI4IiB4PSIxMyIgeT0iMTMiIHJ4PSIyIiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
 
 # make a page
 
