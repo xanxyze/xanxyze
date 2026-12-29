@@ -85,7 +85,7 @@ jobs:
               fs.unlinkSync(name);
               name = small;
             }
-            return tag.replace(/ src="[^"]*"/, () => ` src="${name}"`);
+            return tag.replace(/ src="[^"]*"/, () => ` data-src="${name}"`);
           }
 
           (async () => {
