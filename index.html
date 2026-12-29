@@ -460,24 +460,27 @@
   <script>
     (function () {
       var tapCount = 0;
+      var meowEl = null;
 
       document.addEventListener("click", function (event) {
         var firstH3 = document.querySelector("h3");
         if (!firstH3 || !firstH3.contains(event.target)) return;
 
         tapCount++;
-        var existing = firstH3.querySelector(":scope > sub.meow");
 
-        if (tapCount % 4 === 1) {
-          if (!existing) {
-            var sub = document.createElement("sub");
-            sub.className = "meow";
-            sub.textContent = "meow!";
-            sub.style.color = "#ff0000";
-            firstH3.insertBefore(sub, firstH3.firstChild);
+        if (tapCount % 6 === 3) {
+          if (!meowEl) {
+            meowEl = document.createElement("sub");
+            meowEl.className = "meow";
+            meowEl.textContent = "meow!";
+            meowEl.style.color = "#ff0000";
+            firstH3.parentNode.insertBefore(meowEl, firstH3);
           }
-        } else if (tapCount % 4 === 0) {
-          if (existing) existing.remove();
+        } else if (tapCount % 6 === 0) {
+          if (meowEl) {
+            meowEl.remove();
+            meowEl = null;
+          }
         }
       }, false);
     })();
