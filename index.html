@@ -380,33 +380,55 @@
 
       apply(root.getAttribute("data-choice"));
 
-      function example(img) {
+      function wrap(img) {
         var target = img.parentNode.tagName === "A" ? img.parentNode : img;
+        var box = document.createElement("span");
+        box.className = "shot";
+        target.parentNode.insertBefore(box, target);
+        box.appendChild(target);
+        return box;
+      }
+
+      function load(img) {
+        if (img.getAttribute("data-src") && !img.getAttribute("src")) {
+          img.setAttribute("src", img.getAttribute("data-src"));
+        }
+      }
+
+      function example(img) {
+        var box = wrap(img);
         var row = document.createElement("span");
         var link = document.createElement("a");
-        var box = document.createElement("span");
         row.className = "example";
         link.href = "#";
         link.innerHTML = "<strong><em>view example</em></strong>";
-        box.className = "shot";
         box.style.display = "none";
-        target.parentNode.insertBefore(row, target);
-        target.parentNode.insertBefore(box, target);
+        box.parentNode.insertBefore(row, box);
         row.appendChild(link);
-        box.appendChild(target);
         link.addEventListener("click", function (event) {
           event.preventDefault();
           var open = box.style.display === "none";
-          if (open && img.getAttribute("data-src") && !img.getAttribute("src")) {
-            img.setAttribute("src", img.getAttribute("data-src"));
-          }
+          if (open) load(img);
           box.style.display = open ? "block" : "none";
           link.innerHTML = "<strong><em>" + (open ? "hide" : "view") + " example</em></strong>";
         }, false);
       }
 
-      var shots = document.querySelectorAll('#frame img:not(.badge):not([src*="shields.io"])');
-      for (var s = 0; s < shots.length; s++) example(shots[s]);
+      var sections = [[]];
+      var all = document.querySelectorAll("#frame img");
+      for (var a = 0; a < all.length; a++) {
+        var src = all[a].getAttribute("src") || "";
+        if (/(^| )badge( |$)/.test(all[a].className) || src.indexOf("shields.io") !== -1) sections.push([]);
+        else sections[sections.length - 1].push(all[a]);
+      }
+      for (var s = 0; s < sections.length; s++) {
+        if (sections[s].length === 1) {
+          load(sections[s][0]);
+          wrap(sections[s][0]);
+        } else {
+          for (var p = 0; p < sections[s].length; p++) example(sections[s][p]);
+        }
+      }
 
       var mode = document.getElementById("mode");
       mode.setAttribute("aria-pressed", root.className === "old");
