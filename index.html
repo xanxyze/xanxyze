@@ -105,6 +105,11 @@
       border-radius: 8px;
     }
 
+    #frame .example {
+      display: block;
+      margin: 16px 0;
+    }
+
     #frame .shot {
       display: block;
       margin: 12px 0 0;
@@ -375,13 +380,33 @@
 
       apply(root.getAttribute("data-choice"));
 
-      var shots = document.querySelectorAll('#frame img:not(.badge):not([src*="shields.io"])');
-      for (var s = 0; s < shots.length; s++) {
+      function example(img) {
+        var target = img.parentNode.tagName === "A" ? img.parentNode : img;
+        var row = document.createElement("span");
+        var link = document.createElement("a");
         var box = document.createElement("span");
+        row.className = "example";
+        link.href = "#";
+        link.innerHTML = "<strong><em>view example</em></strong>";
         box.className = "shot";
-        shots[s].parentNode.insertBefore(box, shots[s]);
-        box.appendChild(shots[s]);
+        box.style.display = "none";
+        target.parentNode.insertBefore(row, target);
+        target.parentNode.insertBefore(box, target);
+        row.appendChild(link);
+        box.appendChild(target);
+        link.addEventListener("click", function (event) {
+          event.preventDefault();
+          var open = box.style.display === "none";
+          if (open && img.getAttribute("data-src") && !img.getAttribute("src")) {
+            img.setAttribute("src", img.getAttribute("data-src"));
+          }
+          box.style.display = open ? "block" : "none";
+          link.innerHTML = "<strong><em>" + (open ? "hide" : "view") + " example</em></strong>";
+        }, false);
       }
+
+      var shots = document.querySelectorAll('#frame img:not(.badge):not([src*="shields.io"])');
+      for (var s = 0; s < shots.length; s++) example(shots[s]);
 
       var mode = document.getElementById("mode");
       mode.setAttribute("aria-pressed", root.className === "old");
