@@ -55,16 +55,12 @@ depending on where you found me, this might differ from my other aesthetics. i m
 <a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="on" src="https://github.com/user-attachments/assets/6bed4ed1-2df6-4a81-a33d-88d8ba80fa52" /></a>
 - beautiful, functional — identical to modern webkit
 
----
-
 ## platforms
 
 [![github](https://img.shields.io/badge/github-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://github.com/xanxyze)
 [![discord](https://img.shields.io/badge/discord-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=discord&logoColor=white)](https://discord.com/users/1362599218719756361)
 [![tiktok](https://img.shields.io/badge/tiktok-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xanxyze)
 [![reddit](https://img.shields.io/badge/reddit-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=reddit&logoColor=white)](https://www.reddit.com/user/xanxyze)
-
----
 
 ## currently learning
 
