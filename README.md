@@ -14,16 +14,12 @@ depending on where you found me, this might differ from my other aesthetics. i m
 
 [***download latest***](https://github.com/xanxyze/lsgif/releases/latest/download/lsgif.deb)
 
----
-
 [![roundthecorner](https://img.shields.io/badge/roundthecorner-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zcXVpcmNsZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiID4gPHBhdGggZD0iTTEyIDNjNy4yIDAgOSAxLjggOSA5cy0xLjggOS05IDktOS0xLjgtOS05IDEuOC05IDktOSIgLz4gPC9zdmc%2B)](https://github.com/xanxyze/roundthecorner)<br><sub>[<b>v1.0.0</b> see [releases](https://github.com/xanxyze/roundthecorner/releases) for more]</sub><br>
 *rid square icons on ios 6 with this tweak (requires mobilesubstrate)*
 - rounds square app and bookmark icons<br>
 <sub>*only tested on original ipad mini, ios 6.1.3.</sub>
 
 [***download latest***](https://github.com/xanxyze/roundthecorner/releases/latest/download/roundthecorner.deb)
-
----
 
 ### shortcuts
 
@@ -32,10 +28,8 @@ depending on where you found me, this might differ from my other aesthetics. i m
 - includes multiple dns options
 - network isolation (turns off wifi, data, and vpns/turns on airplane mode to assist the dns)
 
----
-
 ### xanxyze.github.io
-<sub>note: legacy ios mode may experience some difficulties loading content, and some styling may be improper. a fix is being worked on.
+<sub>note: legacy ios mode may experience some difficulties loading content. a fix is being worked on.
 
 [![visit](https://img.shields.io/badge/-FF1493?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1leHRlcm5hbC1saW5rIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iLTMuNDcgLTAuNzUgMjUuNDUgMjUuNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNSAzaDZ2NiIgLz4gPHBhdGggZD0iTTEwIDE0IDIxIDMiIC8%2BIDxwYXRoIGQ9Ik0xOCAxM3Y2YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjhhMiAyIDAgMCAxIDItMmg2IiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
 <br><sub>[<b>12/27/26</b> design and workflow updates • pics updated 12/27/26]</sub><br>
