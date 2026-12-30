@@ -55,11 +55,11 @@ depending on where you found me, this might differ from my other aesthetics. i m
 *running ***legacy ios mode***:* <sup>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">releases</a></b></sup>
 
 **legacy ios mode ***off*****
-<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="off" src="https://github.com/user-attachments/assets/981cd540-a0d9-4486-abf2-5b651f4c2b90" /></a>
+<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="731" alt="image" src="https://github.com/user-attachments/assets/50983bef-008b-403c-9298-6f3e5b34ccb0" /></a>
 - ugly
 
 **legacy ios mode ***on*****
-<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="on" src="https://github.com/user-attachments/assets/6bed4ed1-2df6-4a81-a33d-88d8ba80fa52" /></a>
+<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="731" alt="image" src="https://github.com/user-attachments/assets/01d9f063-976d-4ad9-9f3c-07a5cf389108" /></a>
 - beautiful, functional — identical to modern webkit
 
 ## platforms
