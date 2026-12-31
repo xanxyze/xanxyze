@@ -440,10 +440,10 @@
         else sections[sections.length - 1].push(all[a]);
       }
       for (var s = 0; s < sections.length; s++) {
-        if (sections[s].length === 1) {
-          example(sections[s][0], true);
-        } else {
-          for (var p = 0; p < sections[s].length; p++) example(sections[s][p], false);
+        for (var s = 0; s < sections.length; s++) {
+          for (var p = 0; p < sections[s].length; p++) {
+            example(sections[s][p], false);
+          }
         }
       }
 
