@@ -52,12 +52,12 @@ depending on where you found me, this might differ from my other things. i make 
 *running ***legacy ios mode***:* <sup>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">releases</a></b></sup>
 
 **legacy ios mode ***off*****
-<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="731" alt="image" src="https://github.com/user-attachments/assets/50983bef-008b-403c-9298-6f3e5b34ccb0" /></a>
+<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/4c8d56fe-3964-4684-9bc1-370481a27dd6" /></a>
 - ugly
 
 **legacy ios mode ***on*****
-<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="731" alt="image" src="https://github.com/user-attachments/assets/01d9f063-976d-4ad9-9f3c-07a5cf389108" /></a>
-- beautiful, functional — identical to modern webkit
+<a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/605b3a21-2237-4698-8c47-dca8fa1c9d7e" /></a>
+- beautiful, functional — nearly identical to modern webkit
 
 ## platforms
 
