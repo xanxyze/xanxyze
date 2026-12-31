@@ -1,5 +1,5 @@
 ### hi this is amin
-depending on where you found me, this might differ from my other aesthetics. i make stuff for legacy ios, shortcuts, and i do websites as well. formerly on routinehub (1k+ downloads) — the site has become too cluttered now.
+depending on where you found me, this might differ from my other things. i make stuff for legacy ios, shortcuts, and i do websites as well. formerly on routinehub (1k+ downloads) — the site has become too cluttered now.
 
 # projects
 
