@@ -16,6 +16,7 @@
   <link rel="icon" type="image/png" sizes="96x96" href="ico/favicon-96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="ico/apple-touch-icon.png">
   <link rel="manifest" href="ico/site.webmanifest">
+  <link rel="stylesheet" href="fonts/sheet.css">
   <script>
     (function () {
       var choice = "auto";
@@ -79,9 +80,13 @@
       margin: 0;
       padding: 72px 16px 16px;
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.5;
       font-weight: 500;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Unbounded', 'Montserrat', -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
     }
 
     code, pre {
@@ -218,7 +223,7 @@
       border: 0;
       background: none;
       color: var(--text);
-      font: 600 12px -apple-system, BlinkMacSystemFont, sans-serif;
+      font: 600 12px 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
       cursor: pointer;
       transition: color .25s ease;
       -webkit-tap-highlight-color: transparent;
@@ -244,7 +249,9 @@
 /* LEGACY IOS MODE GENERAL */
 
     html.old { background: #ffffff -webkit-linear-gradient(top, #ffffff 0%, #d4d4d4 55%, #8a8a8a 100%); }
-    html.old body { color: #222222; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    html.old body { color: #222222; font-family: 'Montserrat', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    html.old h1, html.old h2, html.old h3, html.old h4, html.old h5, html.old h6 { font-family: 'Unbounded', 'Montserrat', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    html.old code, html.old pre { font-family: 'Courier New', monospace; }
     html.old #frame { background: #ffffff; word-wrap: break-word; }
     html.old img { height: auto; }
     html.old a { color: #222222; }
@@ -276,7 +283,7 @@
       z-index: 10;
       height: 40px;
       white-space: nowrap;
-      font: 600 12px -apple-system, "Helvetica Neue", sans-serif;
+      font: 600 12px 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
       margin: 0;
       padding: 0 14px;
       border: 0;
@@ -349,10 +356,6 @@
       -webkit-animation: none !important;
       animation: none !important;
     }
-    body, button {
-      font-family: ui-monospace, "SF Mono", Menlo, "Courier New", Courier, monospace !important;
-    }
-
     #frame img.badge,
     #frame img[src*="shields.io"] {
       -webkit-filter: grayscale(100%);
