@@ -50,8 +50,8 @@
         --card: #121212;
         --text: #eeeeee;
         --shot-line: rgba(128, 128, 128, .5);
-        --sky-top: #3a3a3a;
-        --sky: linear-gradient(to bottom, #3a3a3a 0%, #1a1a1a 55%, #000000 100%);
+        --sky-top: #121212;
+        --sky: linear-gradient(to bottom, #121212 0%, #222222 50%, #3d3d3d 100%);
       }
     }
 
@@ -61,8 +61,8 @@
       --card: #121212;
       --text: #eeeeee;
       --shot-line: rgba(128, 128, 128, .5);
-      --sky-top: #3a3a3a;
-      --sky: linear-gradient(to bottom, #3a3a3a 0%, #1a1a1a 55%, #000000 100%);
+      --sky-top: #121212;
+      --sky: linear-gradient(to bottom, #121212 0%, #222222 50%, #3d3d3d 100%);
     }
 
     :root[data-theme="light"] {
@@ -261,7 +261,7 @@
     html.old[data-choice="light"] #theme::before { -webkit-transform: translateX(0); }
     html.old[data-choice="dark"] #theme::before { -webkit-transform: translateX(88px); }
     html.old #theme button { display: block; color: #222222; }
-    html.old[data-theme="dark"] { background: #3a3a3a -webkit-linear-gradient(top, #3a3a3a 0%, #1a1a1a 55%, #000000 100%); }
+    html.old[data-theme="dark"] { background: #121212 -webkit-linear-gradient(top, #121212 0%, #222222 50%, #3d3d3d 100%); }
     html.old[data-theme="dark"] body { color: #eeeeee; }
     html.old[data-theme="dark"] #frame, html.old[data-theme="dark"] #theme { background: #121212; }
     html.old[data-theme="dark"] #theme button { color: #eeeeee; }
@@ -355,13 +355,7 @@
       transition: none !important;
       -webkit-animation: none !important;
       animation: none !important;
-    }
-    #frame img.badge,
-    #frame img[src*="shields.io"] {
-      -webkit-filter: grayscale(100%);
-      filter: grayscale(100%);
-    }
-    @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+    }    @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
       html:not(.old) #mode,
       html:not(.old) #theme {
         background: rgba(255, 255, 255, .6) !important;
