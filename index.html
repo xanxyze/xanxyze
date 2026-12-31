@@ -6,7 +6,7 @@
   <title>@xanxyze</title>
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="amin • legacy ios, shortcuts, and full-stack dev">
-  <meta name="theme-color" content="#ff1493">
+  <meta name="theme-color" content="#555555">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="@xanxyze">
@@ -16,7 +16,6 @@
   <link rel="icon" type="image/png" sizes="96x96" href="ico/favicon-96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="ico/apple-touch-icon.png">
   <link rel="manifest" href="ico/site.webmanifest">
-  <link rel="stylesheet" href="fonts/sheet.css">
   <script>
     (function () {
       var choice = "auto";
@@ -38,31 +37,31 @@
       --bg: #fff5f8;
       --card: #ffffff;
       --text: #222222;
-      --pink: #ff1493;
-      --shot-line: #ffb6c1;
-      --sky-top: #c9dcf5;
-      --sky: linear-gradient(to bottom, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%);
+      --pink: #555555;
+      --shot-line: #cccccc;
+      --sky-top: #ffffff;
+      --sky: linear-gradient(to bottom, #ffffff 0%, #d4d4d4 55%, #8a8a8a 100%);
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #111014;
-        --card: #1b1a20;
+        --bg: #000000;
+        --card: #121212;
         --text: #eeeeee;
-        --shot-line: rgba(255, 182, 193, .35);
-        --sky-top: #0b0e20;
-        --sky: linear-gradient(to bottom, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%);
+        --shot-line: rgba(128, 128, 128, .5);
+        --sky-top: #3a3a3a;
+        --sky: linear-gradient(to bottom, #3a3a3a 0%, #1a1a1a 55%, #000000 100%);
       }
     }
 
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --bg: #111014;
-      --card: #1b1a20;
+      --bg: #000000;
+      --card: #121212;
       --text: #eeeeee;
-      --shot-line: rgba(255, 182, 193, .35);
-      --sky-top: #0b0e20;
-      --sky: linear-gradient(to bottom, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%);
+      --shot-line: rgba(128, 128, 128, .5);
+      --sky-top: #3a3a3a;
+      --sky: linear-gradient(to bottom, #3a3a3a 0%, #1a1a1a 55%, #000000 100%);
     }
 
     :root[data-theme="light"] {
@@ -80,13 +79,9 @@
       margin: 0;
       padding: 72px 16px 16px;
       color: var(--text);
-      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-weight: 500;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.5;
-    }
-    
-    h1, h2, h3, h4, h5, h6 {
-      font-family: 'Unbounded', 'Montserrat', -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-weight: 500;
     }
 
     code, pre {
@@ -111,7 +106,7 @@
       border-radius: 24px;
       border: none;
     }
-    
+
     #frame .example {
       display: block;
       margin: 16px 0;
@@ -120,13 +115,13 @@
     #frame .shot {
       display: block;
       margin: 12px 0 0;
-      border: 1px solid #ffb6c1;
+      border: 1px solid #cccccc;
       border-color: var(--shot-line);
       border-radius: 16px;
     }
 
     html.old[data-theme="dark"] #frame .shot {
-      border-color: rgba(255, 182, 193, .35);
+      border-color: rgba(128, 128, 128, .5);
     }
 
     #frame .shot img {
@@ -161,7 +156,7 @@
     }
 
     a {
-      color: var(--pink);
+      color: var(--text);
     }
 
     #theme {
@@ -186,7 +181,7 @@
     }
 
     #theme.scrolled::before {
-      background: #ff1493;
+      background: #555555;
     }
 
     #theme.scrolled button[aria-pressed="true"] {
@@ -201,7 +196,7 @@
       width: 44px;
       height: 32px;
       border-radius: 999px;
-      background: #ffb6c1;
+      background: #cccccc;
       transform: translateX(44px);
       transition: transform .25s ease;
     }
@@ -223,7 +218,7 @@
       border: 0;
       background: none;
       color: var(--text);
-      font: 600 12px 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font: 600 12px -apple-system, BlinkMacSystemFont, sans-serif;
       cursor: pointer;
       transition: color .25s ease;
       -webkit-tap-highlight-color: transparent;
@@ -245,33 +240,32 @@
     }
 
     main, nav { display: block; }
-    
+
 /* LEGACY IOS MODE GENERAL */
 
-    html.old { background: #c9dcf5 -webkit-linear-gradient(top, #c9dcf5 0%, #e6dcf3 35%, #ffd3dc 65%, #ffb6c1 82%, #ffd9c7 100%); }
-    html.old body { color: #222222; font-family: 'Montserrat', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
-    html.old h1, html.old h2, html.old h3, html.old h4, html.old h5, html.old h6 { font-family: 'Unbounded', 'Montserrat', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
-    html.old code, html.old pre { font-family: 'Courier New', monospace; }
+    html.old { background: #ffffff -webkit-linear-gradient(top, #ffffff 0%, #d4d4d4 55%, #8a8a8a 100%); }
+    html.old body { color: #222222; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
     html.old #frame { background: #ffffff; word-wrap: break-word; }
     html.old img { height: auto; }
-    html.old a { color: #ff1493; }
+    html.old a { color: #222222; }
+    html.old[data-theme="dark"] a { color: #eeeeee; }
     html.old #theme { display: -webkit-box; top: 16px; right: 32px; background: #ffffff; }
     html.old #theme::before { -webkit-transform: translateX(44px); }
     html.old[data-choice="light"] #theme::before { -webkit-transform: translateX(0); }
     html.old[data-choice="dark"] #theme::before { -webkit-transform: translateX(88px); }
     html.old #theme button { display: block; color: #222222; }
-    html.old[data-theme="dark"] { background: #0b0e20 -webkit-linear-gradient(top, #0b0e20 0%, #1d1a3a 35%, #43244f 62%, #8a2f66 80%, #b8577a 92%, #c9786f 100%); }
+    html.old[data-theme="dark"] { background: #3a3a3a -webkit-linear-gradient(top, #3a3a3a 0%, #1a1a1a 55%, #000000 100%); }
     html.old[data-theme="dark"] body { color: #eeeeee; }
-    html.old[data-theme="dark"] #frame, html.old[data-theme="dark"] #theme { background: #1b1a20; }
+    html.old[data-theme="dark"] #frame, html.old[data-theme="dark"] #theme { background: #121212; }
     html.old[data-theme="dark"] #theme button { color: #eeeeee; }
     html.old[data-theme="dark"] #theme button[aria-pressed="true"] { color: #222222; }
     html.old #theme.scrolled { background: #222222; }
     html.old #theme.scrolled button { color: #ffffff; }
-    html.old #theme.scrolled::before { background: #ff1493; }
+    html.old #theme.scrolled::before { background: #555555; }
     html.old[data-theme="dark"] #theme.scrolled { background: #eeeeee; }
-    html.old[data-theme="dark"] #theme.scrolled button { color: #1b1a20; }
+    html.old[data-theme="dark"] #theme.scrolled button { color: #121212; }
     html.old[data-theme="dark"] #theme.scrolled button[aria-pressed="true"] { color: #ffffff; }
-    
+
 /* END^ */
 
     #mode {
@@ -282,7 +276,7 @@
       z-index: 10;
       height: 40px;
       white-space: nowrap;
-      font: 600 12px 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font: 600 12px -apple-system, "Helvetica Neue", sans-serif;
       margin: 0;
       padding: 0 14px;
       border: 0;
@@ -305,8 +299,8 @@
       stroke-linejoin: round;
     }
 
-    html.old[data-theme="dark"] #mode { background: #1b1a20; color: #eeeeee; }
-    #mode[aria-pressed="true"], html.old[data-theme="dark"] #mode[aria-pressed="true"] { background: #ff1493; color: #ffffff; }
+    html.old[data-theme="dark"] #mode { background: #121212; color: #eeeeee; }
+    #mode[aria-pressed="true"], html.old[data-theme="dark"] #mode[aria-pressed="true"] { background: #555555; color: #ffffff; }
 
     #mode.scrolled,
     html.old[data-theme="dark"] #mode.scrolled {
@@ -318,18 +312,18 @@
     html[data-theme="dark"] #mode.scrolled,
     html.old[data-theme="dark"] #mode.scrolled {
       background: #eeeeee;
-      color: #1b1a20;
+      color: #121212;
     }
 
     @media (prefers-color-scheme: dark) {
       html:not([data-theme="light"]):not(.old) #mode.scrolled {
         background: #eeeeee;
-        color: #1b1a20;
+        color: #121212;
       }
     }
 
     #mode.scrolled[aria-pressed="true"] {
-      background: #ff1493 !important;
+      background: #555555 !important;
       color: #ffffff !important;
     }
 
@@ -355,6 +349,86 @@
       -webkit-animation: none !important;
       animation: none !important;
     }
+    body, button {
+      font-family: ui-monospace, "SF Mono", Menlo, "Courier New", Courier, monospace !important;
+    }
+
+    #frame img.badge,
+    #frame img[src*="shields.io"] {
+      -webkit-filter: grayscale(100%);
+      filter: grayscale(100%);
+    }
+    @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+      html:not(.old) #mode,
+      html:not(.old) #theme {
+        background: rgba(255, 255, 255, .6) !important;
+        color: var(--text) !important;
+        -webkit-backdrop-filter: blur(12px) saturate(180%);
+        backdrop-filter: blur(12px) saturate(180%);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 4px 16px rgba(0, 0, 0, .18);
+      }
+
+      html:not(.old) #theme button {
+        color: var(--text) !important;
+      }
+
+      html:not(.old) #theme::before {
+        background: var(--text) !important;
+      }
+
+      html:not(.old) #theme button[aria-pressed="true"] {
+        color: var(--card) !important;
+      }
+
+      html[data-theme="dark"]:not(.old) #mode,
+      html[data-theme="dark"]:not(.old) #theme {
+        background: rgba(28, 28, 28, .6) !important;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, .15), 0 4px 16px rgba(0, 0, 0, .4);
+      }
+
+      @media (prefers-color-scheme: dark) {
+        html:not([data-theme="light"]):not(.old) #mode,
+        html:not([data-theme="light"]):not(.old) #theme {
+          background: rgba(28, 28, 28, .6) !important;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, .15), 0 4px 16px rgba(0, 0, 0, .4);
+        }
+      }
+    }
+    html:not(.old) #mode,
+    html:not(.old) #mode.scrolled,
+    html:not(.old) #theme,
+    html:not(.old) #theme.scrolled {
+      background: rgba(255, 255, 255, .55);
+      color: var(--text);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, .18);
+      -webkit-backdrop-filter: blur(14px) saturate(180%);
+      backdrop-filter: blur(14px) saturate(180%);
+    }
+
+    html:not(.old) #theme.scrolled button:not([aria-pressed="true"]) {
+      color: var(--text);
+    }
+
+    html:not(.old)[data-theme="dark"] #mode,
+    html:not(.old)[data-theme="dark"] #mode.scrolled,
+    html:not(.old)[data-theme="dark"] #theme,
+    html:not(.old)[data-theme="dark"] #theme.scrolled {
+      background: rgba(18, 18, 18, .55);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html:not(.old):not([data-theme="light"]) #mode,
+      html:not(.old):not([data-theme="light"]) #mode.scrolled,
+      html:not(.old):not([data-theme="light"]) #theme,
+      html:not(.old):not([data-theme="light"]) #theme.scrolled {
+        background: rgba(18, 18, 18, .55);
+      }
+    }
+
+    html:not(.old) #mode[aria-pressed="true"] {
+      background: #555555 !important;
+      color: #ffffff !important;
+    }
   </style>
 </head>
 <body>
@@ -363,7 +437,7 @@
   </button>
   <nav id="theme" aria-label="appearance">
     <button type="button" data-set="light" aria-label="light">
-      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg>
+      <svg viewBox="0 0 24 24"><path d="m10 20-1.25-2.5L6 18" /> <path d="M10 4 8.75 6.5 6 6" /> <path d="m14 20 1.25-2.5L18 18" /> <path d="m14 4 1.25 2.5L18 6" /> <path d="m17 21-3-6h-4" /> <path d="m17 3-3 6 1.5 3" /> <path d="M2 12h6.5L10 9" /> <path d="m20 10-1.5 2 1.5 2" /> <path d="M22 12h-6.5L14 15" /> <path d="m4 10 1.5 2L4 14" /> <path d="m7 21 3-6-1.5-3" /> <path d="m7 3 3 6h4" /></svg>
     </button>
     <button type="button" data-set="auto">auto</button>
     <button type="button" data-set="dark" aria-label="dark">
@@ -437,20 +511,8 @@
         }, false);
       }
 
-      var sections = [[]];
-      var all = document.querySelectorAll("#frame img");
-      for (var a = 0; a < all.length; a++) {
-        var src = all[a].getAttribute("src") || "";
-        if (/(^| )badge( |$)/.test(all[a].className) || src.indexOf("shields.io") !== -1) sections.push([]);
-        else sections[sections.length - 1].push(all[a]);
-      }
-      for (var s = 0; s < sections.length; s++) {
-        for (var s = 0; s < sections.length; s++) {
-          for (var p = 0; p < sections[s].length; p++) {
-            example(sections[s][p], false);
-          }
-        }
-      }
+      var shots = document.querySelectorAll('#frame img:not(.badge):not([src*="shields.io"])');
+      for (var s = 0; s < shots.length; s++) example(shots[s], false);
 
       var mode = document.getElementById("mode");
       mode.setAttribute("aria-pressed", root.className === "old");
