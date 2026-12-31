@@ -32,6 +32,27 @@
     })();
   </script>
   <style>
+    @font-face {
+        font-family: 'Montserrat';
+        src: url('fonts/montserrat/font.woff2') format('woff2');
+        font-weight: 100 900;
+        font-style: normal;
+    }
+    
+    @font-face {
+        font-family: 'Montserrat';
+        src: url('fonts/montserrat/italic.woff2') format('woff2');
+        font-weight: 100 900;
+        font-style: italic;
+    }
+    
+    @font-face {
+        font-family: 'Unbounded';
+        src: url('fonts/unbounded/font.woff2') format('woff2');
+        font-weight: 100 900;
+        font-style: normal;
+    }
+    
     :root {
       color-scheme: light dark;
       --bg: #fff5f8;
@@ -79,8 +100,12 @@
       margin: 0;
       padding: 72px 16px 16px;
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.5;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Unbounded', 'Montserrat', -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
     }
 
     code, pre {
