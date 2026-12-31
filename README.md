@@ -42,7 +42,6 @@ depending on where you found me, this might differ from my other things. i make 
 <img width="800" height="296" alt="notification" src="https://github.com/user-attachments/assets/858116e2-d3b2-4c33-bc15-785a5eba71ba" />
 
 ### xanxyze.github.io
-<br>
 <sub>note: several transitions are currently being worked on, and long font load times in legacy ios mode will be fixed soon.</sub>
 <br>
 
