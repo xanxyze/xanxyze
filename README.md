@@ -42,8 +42,6 @@ depending on where you found me, this might differ from my other things. i make 
 <img width="800" height="296" alt="notification" src="https://github.com/user-attachments/assets/858116e2-d3b2-4c33-bc15-785a5eba71ba" />
 
 ### xanxyze.github.io
-<sub>note: several transitions are currently being worked on, and long font load times in legacy ios mode will be fixed soon as i work on a new theme.</sub>
-<br>
 
 [![visit](https://img.shields.io/badge/-333333?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1leHRlcm5hbC1saW5rIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iLTMuNDcgLTAuNzUgMjUuNDUgMjUuNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiA%2BIDxwYXRoIGQ9Ik0xNSAzaDZ2NiIgLz4gPHBhdGggZD0iTTEwIDE0IDIxIDMiIC8%2BIDxwYXRoIGQ9Ik0xOCAxM3Y2YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjhhMiAyIDAgMCAxIDItMmg2IiAvPiA8L3N2Zz4%3D)](https://xanxyze.github.io/)
 <br><sub>[<b>12/31/26</b> design updates]</sub><br>
