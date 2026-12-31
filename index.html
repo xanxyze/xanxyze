@@ -41,7 +41,7 @@
       --pink: #555555;
       --shot-line: #cccccc;
       --sky-top: #ffffff;
-      --sky: linear-gradient(to bottom, #ffffff 0%, #d4d4d4 55%, #8a8a8a 100%);
+      --sky: linear-gradient(to bottom, #ffffff 0%, #dcdcdc 35%, #c4a3a5 60%, #a03a40 82%, #6e0b12 100%);
     }
 
     @media (prefers-color-scheme: dark) {
@@ -51,7 +51,7 @@
         --text: #eeeeee;
         --shot-line: rgba(128, 128, 128, .5);
         --sky-top: #121212;
-        --sky: linear-gradient(to bottom, #121212 0%, #222222 50%, #3d3d3d 100%);
+        --sky: linear-gradient(to bottom, #121212 0%, #222222 30%, #35191c 55%, #5c1218 80%, #7d0a12 100%);
       }
     }
 
@@ -62,7 +62,7 @@
       --text: #eeeeee;
       --shot-line: rgba(128, 128, 128, .5);
       --sky-top: #121212;
-      --sky: linear-gradient(to bottom, #121212 0%, #222222 50%, #3d3d3d 100%);
+      --sky: linear-gradient(to bottom, #121212 0%, #222222 30%, #35191c 55%, #5c1218 80%, #7d0a12 100%);
     }
 
     :root[data-theme="light"] {
@@ -248,7 +248,7 @@
 
 /* LEGACY IOS MODE GENERAL */
 
-    html.old { background: #ffffff -webkit-linear-gradient(top, #ffffff 0%, #d4d4d4 55%, #8a8a8a 100%); }
+    html.old { background: #ffffff -webkit-linear-gradient(top, #ffffff 0%, #dcdcdc 35%, #c4a3a5 60%, #a03a40 82%, #6e0b12 100%); }
     html.old body { color: #222222; font-family: 'Montserrat', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
     html.old h1, html.old h2, html.old h3, html.old h4, html.old h5, html.old h6 { font-family: 'Unbounded', 'Montserrat', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
     html.old code, html.old pre { font-family: 'Courier New', monospace; }
@@ -261,7 +261,7 @@
     html.old[data-choice="light"] #theme::before { -webkit-transform: translateX(0); }
     html.old[data-choice="dark"] #theme::before { -webkit-transform: translateX(88px); }
     html.old #theme button { display: block; color: #222222; }
-    html.old[data-theme="dark"] { background: #121212 -webkit-linear-gradient(top, #121212 0%, #222222 50%, #3d3d3d 100%); }
+    html.old[data-theme="dark"] { background: #121212 -webkit-linear-gradient(top, #121212 0%, #222222 30%, #35191c 55%, #5c1218 80%, #7d0a12 100%); }
     html.old[data-theme="dark"] body { color: #eeeeee; }
     html.old[data-theme="dark"] #frame, html.old[data-theme="dark"] #theme { background: #121212; }
     html.old[data-theme="dark"] #theme button { color: #eeeeee; }
