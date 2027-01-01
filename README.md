@@ -52,7 +52,7 @@ depending on where you found me, this might differ from my other things. i make 
 **what's new?**
 - updated theme, theme switcher and buttons
 
-*fun fact:* the ***legacy ios mode*** button enables a functional version of the page catered to webkit on ios 6!
+*good to know:* the ***legacy ios mode*** button enables a functional version of the page catered to webkit on ios 6!
 
 ## platforms
 
