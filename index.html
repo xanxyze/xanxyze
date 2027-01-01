@@ -1051,7 +1051,7 @@
           if (xhr.readyState !== 4) return;
           send.disabled = false;
           if (xhr.status === 200) { wipe(); status.textContent = "sent, ty!"; }
-          else status.textContent = xhr.status === 429 ? "slow down a sec" : "couldn’t send, try again later";
+          else status.textContent = xhr.status === 429 ? "slow down a sec" : xhr.status + " " + xhr.responseText;
         };
         send.disabled = true;
         status.textContent = "sending…";
