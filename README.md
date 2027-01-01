@@ -51,7 +51,7 @@ depending on where you found me, this might differ from my other things. i make 
 **what's new?**
 - updated example pics
 
-*^good to know**
+**good to know**
 the page’s ***legacy ios mode*** button enables a functional version of the page catered to webkit on ios 6!
 
 <img width="1621" height="416" alt="image" src="https://github.com/user-attachments/assets/ca5d5330-c2be-4e5b-a0e2-0b38f828f6c2" />
