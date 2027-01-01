@@ -93,7 +93,8 @@
       font-family: 'IBM Plex Mono', ui-monospace, "SF Mono", Menlo, Courier, monospace;
     }
 
-    #frame {
+    #frame,
+    #cute {
       max-width: 768px;
       margin: 0 auto;
       padding: 10px 32px;
@@ -108,17 +109,20 @@
       height: auto;
     }
 
-    #frame img {
+    #frame img,
+    #cute img {
       border-radius: 24px;
       border: none;
     }
 
-    #frame .example {
+    #frame .example,
+    #cute .example {
       display: block;
       margin: 16px 0;
     }
 
-    #frame .shot {
+    #frame .shot,
+    #cute .shot {
       display: block;
       margin: 12px 0 0;
       border: 1px solid #cccccc;
@@ -126,22 +130,26 @@
       border-radius: 16px;
     }
 
-    html.legacyiosmode[data-theme="dark"] #frame .shot {
+    html.legacyiosmode[data-theme="dark"] #frame .shot,
+    html.legacyiosmode[data-theme="dark"] #cute .shot {
       border-color: rgba(128, 128, 128, .5);
     }
 
-    #frame .shot img {
+    #frame .shot img,
+    #cute .shot img {
       display: block;
       width: 100%;
       border: 0;
       border-radius: 15px;
     }
 
-    #frame h3, #frame h4 {
+    #frame h3, #frame h4,
+    #cute h3, #cute h4 {
       margin-bottom: 12px;
     }
 
-    #frame h3 + p, #frame h4 + p {
+    #frame h3 + p, #frame h4 + p,
+    #cute h3 + p, #cute h4 + p {
       margin-top: 0;
     }
 
@@ -258,7 +266,8 @@
     html.legacyiosmode body { color: #222222; font-family: 'IBM Plex Mono', ui-monospace, "SF Mono", Menlo, Courier, monospace; }
     html.legacyiosmode h1, html.legacyiosmode h2, html.legacyiosmode h3, html.legacyiosmode h4, html.legacyiosmode h5, html.legacyiosmode h6 { font-family: 'IBM Plex Mono', ui-monospace, "SF Mono", Menlo, Courier, monospace; }
     html.legacyiosmode code, html.legacyiosmode pre { font-family: 'IBM Plex Mono', ui-monospace, "SF Mono", Menlo, Courier, monospace; }
-    html.legacyiosmode #frame { background: #ffffff; box-shadow: none; word-wrap: break-word; }
+    html.legacyiosmode #frame,
+    html.legacyiosmode #cute { background: #ffffff; box-shadow: none; word-wrap: break-word; }
     html.legacyiosmode img { height: auto; }
     html.legacyiosmode a { color: #222222; }
     html.legacyiosmode[data-theme="dark"] a { color: #eeeeee; }
@@ -269,7 +278,7 @@
     html.legacyiosmode #theme button { display: block; color: #222222; }
     html.legacyiosmode[data-theme="dark"] { background: #121212 -webkit-linear-gradient(top, #121212 0%, #222222 30%, #35191c 55%, #5c1218 80%, #7d0a12 100%); }
     html.legacyiosmode[data-theme="dark"] body { color: #eeeeee; }
-    html.legacyiosmode[data-theme="dark"] #frame, html.legacyiosmode[data-theme="dark"] #theme { background: #121212; box-shadow: none; }
+    html.legacyiosmode[data-theme="dark"] #frame, html.legacyiosmode[data-theme="dark"] #theme, html.legacyiosmode[data-theme="dark"] #cute { background: #121212; box-shadow: none; }
     html.legacyiosmode[data-theme="dark"] #theme { border-color: #444444; }
     html.legacyiosmode[data-theme="dark"] #theme button { color: #eeeeee; }
     html.legacyiosmode[data-theme="dark"] #theme button[aria-pressed="true"] { color: #222222; }
@@ -443,12 +452,67 @@
       animation: none !important;
     }
 
+    #cute { display: none; padding: 24px; text-align: center; }
+    #tabs { display: flex; justify-content: center; gap: 12px; max-width: 768px; margin: 0 auto 16px; text-align: center; }
+    #tabs .kit { margin: 0; }
+    .kit, #who {
+      position: relative;
+      margin: 0;
+      padding: 10px 16px;
+      border: 1px solid #cccccc;
+      border-color: var(--shot-line);
+      border-radius: 999px;
+      background: #ffffff;
+      background: var(--card);
+      color: #222222;
+      color: var(--text);
+      color-scheme: inherit;
+      font: 600 12px 'IBM Plex Mono', ui-monospace, Menlo, Courier, monospace;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    #who { cursor: text; }
+    #cute button[data-ink] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 40px;
+      padding: 0;
+    }
+    #cute button[data-ink] svg {
+      width: 18px;
+      height: 18px;
+      vertical-align: middle;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    #cute button[data-ink="#111111"] { background: #111111 !important; }
+    #cute button[data-ink="#7d0a12"] { background: #7d0a12 !important; }
+    #cute button[data-ink="#999999"] { background: #999999 !important; }
+    #pad { display: block; box-sizing: border-box; width: 100%; margin: 0 0 16px; background: #ffffff; border: 1px solid #cccccc; border-color: var(--shot-line); border-radius: 24px; touch-action: none; }
+    .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 auto 16px; width: 100%; }
+    .row:last-of-type { margin-bottom: 0; }
+    .row .kit { box-sizing: border-box; flex: 1 1 calc(50% - 6px); min-width: 0; margin: 0; }
+    #who { display: block; box-sizing: border-box; width: 100%; margin: 0 auto 16px; font-size: 16px; }
+    #status { margin: 0; line-height: 1; text-box-trim: trim-both; text-box-edge: cap alphabetic; }
+    #status:not(:empty) { margin-top: 16px; }
+    html body .kit.kit[aria-pressed="true"]:not([data-ink]),
+    html body #cute button[data-ink="#ffffff"][aria-pressed="true"] { background: #222222 !important; background: var(--text) !important; color: #ffffff !important; color: var(--card) !important; }
+    html body #cute button[data-ink]:not([data-ink="#ffffff"])[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--text), 0 10px 28px -6px var(--drop) !important; }
+    html.legacyiosmode[data-theme="dark"] .kit, html.legacyiosmode[data-theme="dark"] #who { background: #121212; color: #eeeeee; border-color: #444444; }
+    html.legacyiosmode[data-theme="dark"] body .kit.kit[aria-pressed="true"]:not([data-ink]),
+    html.legacyiosmode[data-theme="dark"] body #cute button[data-ink="#ffffff"][aria-pressed="true"] { background: #eeeeee !important; color: #121212 !important; }
+
     @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
       html:not(.legacyiosmode) #mode,
       html:not(.legacyiosmode) #mode.scrolled,
       html:not(.legacyiosmode) #theme,
       html:not(.legacyiosmode) #theme.scrolled,
-      html:not(.legacyiosmode) #frame {
+      html:not(.legacyiosmode) #frame,
+      html:not(.legacyiosmode) #cute {
         background: rgba(255, 255, 255, .55) !important;
         color: var(--text) !important;
         -webkit-backdrop-filter: blur(14px) saturate(180%);
@@ -489,7 +553,8 @@
       html[data-theme="dark"]:not(.legacyiosmode) #mode.scrolled,
       html[data-theme="dark"]:not(.legacyiosmode) #theme,
       html[data-theme="dark"]:not(.legacyiosmode) #theme.scrolled,
-      html[data-theme="dark"]:not(.legacyiosmode) #frame {
+      html[data-theme="dark"]:not(.legacyiosmode) #frame,
+      html[data-theme="dark"]:not(.legacyiosmode) #cute {
         background: rgba(18, 18, 18, .55) !important;
         box-shadow:
           inset 0 1px 0 rgba(255, 255, 255, .22),
@@ -515,7 +580,8 @@
         html:not([data-theme="light"]):not(.legacyiosmode) #mode.scrolled,
         html:not([data-theme="light"]):not(.legacyiosmode) #theme,
         html:not([data-theme="light"]):not(.legacyiosmode) #theme.scrolled,
-        html:not([data-theme="light"]):not(.legacyiosmode) #frame {
+        html:not([data-theme="light"]):not(.legacyiosmode) #frame,
+        html:not([data-theme="light"]):not(.legacyiosmode) #cute {
           background: rgba(18, 18, 18, .55) !important;
           box-shadow:
             inset 0 1px 0 rgba(255, 255, 255, .22),
@@ -578,7 +644,9 @@
       html:not(.legacyiosmode) body #mode#mode,
       html:not(.legacyiosmode) body #theme#theme,
       html:not(.legacyiosmode) body #up#up,
-      html:not(.legacyiosmode) body #share#share {
+      html:not(.legacyiosmode) body #share#share,
+      html:not(.legacyiosmode) body .kit.kit,
+      html:not(.legacyiosmode) body #who#who {
         background:
           radial-gradient(120% 150% at var(--mx) var(--my), var(--caustic), transparent 56%),
           linear-gradient(180deg, var(--lens) -90%, transparent 28%, transparent 74%, var(--lens) 210%),
@@ -590,7 +658,38 @@
           inset 0 0 8px -5px var(--rim-a),
           0 1px 2px var(--drop),
           0 10px 28px -6px var(--drop) !important;
-        transition: transform .45s cubic-bezier(.34, 1.8, .5, 1), opacity .25s ease, visibility .25s, backdrop-filter .35s ease, -webkit-backdrop-filter .35s ease;
+        transition: transform .45s cubic-bezier(.34, 1.8, .5, 1), opacity .25s ease, visibility .25s, backdrop-filter .35s ease, -webkit-backdrop-filter .35s ease, background-color .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease;
+      }
+
+      html:not(.legacyiosmode) body #cute .kit.kit,
+      html:not(.legacyiosmode) body #cute #who#who {
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+      }
+
+      html:not(.legacyiosmode) body #cute button[data-ink="#111111"] {
+        background:
+          radial-gradient(120% 150% at var(--mx) var(--my), var(--caustic), transparent 56%),
+          linear-gradient(180deg, var(--lens) -90%, transparent 28%, transparent 74%, var(--lens) 210%),
+          #111111 !important;
+      }
+
+      html:not(.legacyiosmode) body #cute button[data-ink="#7d0a12"] {
+        background:
+          radial-gradient(120% 150% at var(--mx) var(--my), var(--caustic), transparent 56%),
+          linear-gradient(180deg, var(--lens) -90%, transparent 28%, transparent 74%, var(--lens) 210%),
+          #7d0a12 !important;
+      }
+
+      html:not(.legacyiosmode) body #cute button[data-ink="#999999"] {
+        background:
+          radial-gradient(120% 150% at var(--mx) var(--my), var(--caustic), transparent 56%),
+          linear-gradient(180deg, var(--lens) -90%, transparent 28%, transparent 74%, var(--lens) 210%),
+          #999999 !important;
+      }
+
+      html:not(.legacyiosmode) body #who#who {
+        border-color: var(--rim-b);
       }
 
       html:not(.legacyiosmode) body #mode#mode.scrolled,
@@ -604,7 +703,8 @@
       html:not(.legacyiosmode) body #mode#mode::after,
       html:not(.legacyiosmode) body #theme#theme::after,
       html:not(.legacyiosmode) body #up#up::after,
-      html:not(.legacyiosmode) body #share#share::after {
+      html:not(.legacyiosmode) body #share#share::after,
+      html:not(.legacyiosmode) body .kit.kit::after {
         content: "";
         position: absolute;
         top: -1px;
@@ -623,8 +723,11 @@
       html:not(.legacyiosmode) body #mode#mode:active,
       html:not(.legacyiosmode) body #theme#theme:active,
       html:not(.legacyiosmode) body #up#up.scrolled:active,
-      html:not(.legacyiosmode) body #share#share.scrolled:active {
+      html:not(.legacyiosmode) body #share#share.scrolled:active,
+      html:not(.legacyiosmode) body .kit.kit:active,
+      html:not(.legacyiosmode) body #who#who:focus {
         transform: scale(1.07);
+        outline: none;
       }
 
       html:not(.legacyiosmode) body #theme#theme::before {
@@ -637,9 +740,19 @@
         color: var(--text) !important;
       }
 
-      html:not(.legacyiosmode) body #mode#mode[aria-pressed="true"] {
+      html:not(.legacyiosmode) body #mode#mode[aria-pressed="true"],
+      html:not(.legacyiosmode) body .kit.kit[aria-pressed="true"]:not([data-ink]),
+      html:not(.legacyiosmode) body #cute button[data-ink="#ffffff"][aria-pressed="true"] {
         background: var(--text) !important;
         color: var(--card) !important;
+      }
+
+      html:not(.legacyiosmode) body #cute button[data-ink]:not([data-ink="#ffffff"])[aria-pressed="true"] {
+        box-shadow:
+          0 0 0 2px var(--text),
+          inset 0 0 8px -5px var(--rim-a),
+          0 1px 2px var(--drop),
+          0 10px 28px -6px var(--drop) !important;
       }
     }
   </style>
@@ -663,7 +776,28 @@
   <button type="button" id="share" class="float" aria-label="share page">
     <svg viewBox="0 0 24 24"><path d="M12 2v13" /> <path d="m16 6-4-4-4 4" /> <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /></svg>
   </button>
+  <div id="tabs">
+    <button type="button" class="kit" data-tab="dev">dev</button>
+    <button type="button" class="kit" data-tab="cute">draw me smth</button>
+  </div>
   <main id="frame"><!--content--></main>
+  <section id="cute">
+    <canvas id="pad" width="600" height="450"></canvas>
+    <div class="row inks">
+      <button type="button" class="kit" data-ink="#111111" aria-label="black" aria-pressed="true"></button>
+      <button type="button" class="kit" data-ink="#7d0a12" aria-label="blood"></button>
+      <button type="button" class="kit" data-ink="#999999" aria-label="snow grey"></button>
+      <button type="button" class="kit" data-ink="#ffffff" aria-label="eraser">
+        <svg viewBox="0 0 24 24"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21" /> <path d="M22 21H7" /> <path d="m5 11 9 9" /></svg>
+      </button>
+    </div>
+    <input id="who" maxlength="40" placeholder="your name" required>
+    <div class="row">
+      <button type="button" class="kit" id="wipe">clear</button>
+      <button type="button" class="kit" id="send">send it</button>
+    </div>
+    <p id="status"></p>
+  </section>
   <script>
     (function () {
       var root = document.documentElement;
@@ -807,7 +941,7 @@
         }
       }, false);
 
-      var refractors = [mode, nav, up, share];
+      var refractors = document.querySelectorAll("#mode, #theme, #up, #share, .kit, #who");
       function moveLight(event) {
         if (root.className === "legacyiosmode") return;
         var rect = this.getBoundingClientRect();
@@ -832,6 +966,100 @@
       }
       window.addEventListener("scroll", onScroll, { passive: true });
       onScroll();
+    })();
+  </script>
+  <script>
+    (function () {
+      var ENDPOINT = "https://drawings.xanxyze.workers.dev";
+      var pad = document.getElementById("pad");
+      var ctx = pad.getContext("2d");
+      var status = document.getElementById("status");
+      var send = document.getElementById("send");
+      var ink = "#111111", last = null, drawn = false;
+
+      function each(selector, fn) {
+        var list = document.querySelectorAll(selector);
+        for (var i = 0; i < list.length; i++) fn(list[i], list);
+      }
+
+      function show(tab) {
+        document.getElementById("frame").style.display = tab === "cute" ? "none" : "block";
+        document.getElementById("cute").style.display = tab === "cute" ? "block" : "none";
+        each("#tabs button", function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-tab") === tab); });
+      }
+
+      function wipe() {
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, pad.width, pad.height);
+        drawn = false;
+      }
+
+      function point(e) {
+        var t = e.touches ? e.touches[0] : e;
+        var r = pad.getBoundingClientRect();
+        return [(t.clientX - r.left) * pad.width / r.width, (t.clientY - r.top) * pad.height / r.height];
+      }
+
+      function line(a, b) {
+        ctx.strokeStyle = ink;
+        ctx.lineWidth = ink === "#ffffff" ? 32 : 7;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(a[0], a[1]);
+        ctx.lineTo(b[0] + 0.1, b[1]);
+        ctx.stroke();
+        drawn = true;
+      }
+
+      function start(e) { e.preventDefault(); last = point(e); line(last, last); }
+      function move(e) { if (!last) return; e.preventDefault(); var p = point(e); line(last, p); last = p; }
+      function stop() { last = null; }
+
+      pad.addEventListener("touchstart", start, false);
+      pad.addEventListener("touchmove", move, false);
+      pad.addEventListener("touchend", stop, false);
+      pad.addEventListener("touchcancel", stop, false);
+      pad.addEventListener("mousedown", start, false);
+      window.addEventListener("mousemove", move, false);
+      window.addEventListener("mouseup", stop, false);
+
+      each("#tabs button", function (b) {
+        b.addEventListener("click", function () {
+          var tab = b.getAttribute("data-tab");
+          window.location.hash = tab === "cute" ? "draw" : "dev";
+          show(tab);
+        }, false);
+      });
+
+      each("#cute button[data-ink]", function (b, all) {
+        b.addEventListener("click", function () {
+          ink = b.getAttribute("data-ink");
+          for (var i = 0; i < all.length; i++) all[i].setAttribute("aria-pressed", all[i] === b);
+        }, false);
+      });
+
+      document.getElementById("wipe").addEventListener("click", wipe, false);
+
+      send.addEventListener("click", function () {
+        var who = document.getElementById("who").value.replace(/^\s+|\s+$/g, "");
+        if (!who) { status.textContent = "add your name first"; return; }
+        if (!drawn) { status.textContent = "draw something first"; return; }
+        var xhr = new XMLHttpRequest();
+        xhr.open("POST", ENDPOINT, true);
+        xhr.setRequestHeader("Content-Type", "text/plain");
+        xhr.onreadystatechange = function () {
+          if (xhr.readyState !== 4) return;
+          send.disabled = false;
+          if (xhr.status === 200) { wipe(); status.textContent = "sent, ty!"; }
+          else status.textContent = xhr.status === 429 ? "slow down a sec" : "couldn’t send, try again later";
+        };
+        send.disabled = true;
+        status.textContent = "sending…";
+        xhr.send(JSON.stringify({ name: who, image: pad.toDataURL("image/png") }));
+      }, false);
+
+      wipe();
+      show(window.location.hash === "#draw" ? "cute" : "dev");
     })();
   </script>
 </body>
