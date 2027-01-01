@@ -1,4 +1,4 @@
-<sub>(you’re reading this on github – just so you know, it looks far better <a href=“/index.html>here</a>)</sub>
+<sub><i>you’re reading this on github – just so you know, it looks far better <a href=“/index.html><b>here</b></a></i></sub>
 
 ### hi this is amin
 depending on where you found me, this might differ from my other things. i make stuff for legacy ios, shortcuts, and i do websites as well. formerly on routinehub (1k+ downloads) — the site has become too cluttered now.
