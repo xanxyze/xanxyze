@@ -85,5 +85,5 @@ want a page like [this](https://xanxyze.github.io/)? [copy what i've done](https
 
 <p align="center">
   <strong>@xanxyze</strong><br>
-  <sub>© 2026 amin. all rights reserved (except the page template, which you can use for yourself).</sub>
+  <sub>© 2027 amin. all rights reserved (except the page template, which you can use for yourself).</sub>
 </p>
