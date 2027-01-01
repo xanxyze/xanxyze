@@ -61,7 +61,7 @@
       --card: #121212;
       --text: #eeeeee;
       --shot-line: rgba(128, 128, 128, .5);
-      --sky-top: #121212;
+        --sky-top: #121212;
       --sky: linear-gradient(to bottom, #121212 0%, #222222 30%, #35191c 55%, #5c1218 80%, #7d0a12 100%);
     }
 
@@ -78,7 +78,7 @@
 
     body {
       margin: 0;
-      padding: 72px 16px 112px;
+      padding: 72px 16px 16px;
       color: var(--text);
       font-family: 'IBM Plex Mono', ui-monospace, "SF Mono", Menlo, Courier, monospace;
       line-height: 1.5;
@@ -176,6 +176,9 @@
       border: 1px solid transparent;
       border-radius: 999px;
       background: var(--card);
+      touch-action: none;
+      -webkit-user-select: none;
+      user-select: none;
     }
 
     #theme.scrolled {
@@ -411,6 +414,8 @@
 
     html.legacyiosmode .float { display: block; background: #ffffff; color: #222222; border-color: #cccccc; box-shadow: none; }
     html.legacyiosmode[data-theme="dark"] .float { background: #121212; color: #eeeeee; border-color: #444444; box-shadow: none; }
+    html.legacyiosmode .float.scrolled { background: #222222; color: #ffffff; border-color: #222222; box-shadow: none; }
+    html.legacyiosmode[data-theme="dark"] .float.scrolled { background: #eeeeee; color: #121212; border-color: #eeeeee; box-shadow: none; }
 
     @media (max-width: 379px) {
       #mode,
@@ -662,6 +667,12 @@
     (function () {
       var root = document.documentElement;
       var buttons = document.querySelectorAll("#theme button");
+      var frame = document.getElementById("frame");
+      var firstSub = frame ? frame.querySelector("sub") : null;
+      var firstH3 = frame ? frame.querySelector("h3") : null;
+      if (firstSub && firstH3 && (firstSub.compareDocumentPosition(firstH3) & 4)) {
+        firstSub.parentNode.removeChild(firstSub);
+      }
 
       function apply(choice) {
         root.setAttribute("data-choice", choice);
@@ -740,6 +751,44 @@
       var nav = document.getElementById("theme");
       var up = document.getElementById("up");
       var share = document.getElementById("share");
+      var choices = ["light", "auto", "dark"];
+      var dragging = false;
+
+      function pickChoice(clientX) {
+        var rect = nav.getBoundingClientRect();
+        var inner = Math.max(0, Math.min(rect.width - 8, clientX - rect.left - 4));
+        var idx = Math.min(2, Math.floor((inner / (rect.width - 8)) * 3));
+        var next = choices[idx];
+        if (root.getAttribute("data-choice") !== next) {
+          apply(next);
+          try { localStorage.setItem("theme", next); } catch (e) {}
+        }
+      }
+
+      nav.addEventListener("pointerdown", function (event) {
+        if (event.pointerType === "mouse" && event.button !== 0) return;
+        dragging = true;
+        if (nav.setPointerCapture) {
+          try { nav.setPointerCapture(event.pointerId); } catch (e) {}
+        }
+        pickChoice(event.clientX);
+      });
+
+      nav.addEventListener("pointermove", function (event) {
+        if (!dragging) return;
+        pickChoice(event.clientX);
+      });
+
+      function stopDrag(event) {
+        if (!dragging) return;
+        dragging = false;
+        if (nav.releasePointerCapture) {
+          try { nav.releasePointerCapture(event.pointerId); } catch (e) {}
+        }
+      }
+
+      nav.addEventListener("pointerup", stopDrag);
+      nav.addEventListener("pointercancel", stopDrag);
 
       up.addEventListener("click", function () {
         if ("scrollBehavior" in root.style && root.className !== "legacyiosmode") window.scrollTo({ top: 0, behavior: "smooth" });
