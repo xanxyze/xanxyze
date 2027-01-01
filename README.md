@@ -18,7 +18,8 @@ depending on where you found me, this might differ from my other things. i make 
 *rid square icons on ios 6 with this tweak (requires mobilesubstrate)*
 - NO settings to configure, just install and get normal icons
 
-<img width="1024" height="768" alt="before/after" src="https://github.com/user-attachments/assets/a7b4f9f5-9f68-4551-ac45-05ca17dd9718" />
+<img width="3200" height="2400" alt="before/after" src="https://github.com/user-attachments/assets/8e971721-a7e7-475b-9d15-b12264170ffa" />
+
 
 <sub>only tested on original ipad mini, ios 6.1.3.</sub>
 
