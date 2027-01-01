@@ -78,7 +78,7 @@
 
     body {
       margin: 0;
-      padding: 72px 16px 16px;
+      padding: 72px 16px 112px;
       color: var(--text);
       font-family: 'Geist Mono', ui-monospace, "SF Mono", Menlo, Courier, monospace;
       line-height: 1.5;
@@ -366,6 +366,63 @@
       }
     }
 
+    .float {
+      position: fixed;
+      right: 32px;
+      right: max(32px, calc(50% - 400px));
+      z-index: 10;
+      width: 40px;
+      height: 40px;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      border: 1px solid transparent;
+      border-radius: 20px;
+      background: #ffffff;
+      background: var(--card);
+      color: #222222;
+      color: var(--text);
+      cursor: pointer;
+      visibility: hidden;
+      opacity: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .float.scrolled {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    #up {
+      bottom: 64px;
+      bottom: calc(env(safe-area-inset-bottom, 0px) + 64px);
+    }
+
+    #share {
+      bottom: 16px;
+      bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+    }
+
+    .float svg {
+      width: 18px;
+      height: 18px;
+      vertical-align: middle;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    html.old .float { background: #ffffff; color: #222222; border-color: #cccccc; }
+    html.old[data-theme="dark"] .float { background: #121212; color: #eeeeee; border-color: #444444; }
+
+    @media (max-width: 379px) {
+      .float {
+        right: 16px;
+      }
+    }
+
     html.old *,
     html.old *:before,
     html.old *:after {
@@ -502,7 +559,9 @@
 
     @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
       html:not(.old) body #mode#mode,
-      html:not(.old) body #theme#theme {
+      html:not(.old) body #theme#theme,
+      html:not(.old) body #up#up,
+      html:not(.old) body #share#share {
         background: linear-gradient(180deg, var(--lens) -95%, transparent 30%, transparent 80%, var(--lens) 215%), var(--glass) !important;
         border-color: transparent;
         -webkit-backdrop-filter: blur(9px) saturate(220%) brightness(1.08);
@@ -511,11 +570,13 @@
           inset 0 0 8px -5px var(--rim-a),
           0 1px 2px var(--drop),
           0 10px 28px -6px var(--drop) !important;
-        transition: transform .45s cubic-bezier(.34, 1.8, .5, 1);
+        transition: transform .45s cubic-bezier(.34, 1.8, .5, 1), opacity .25s ease, visibility .25s;
       }
 
       html:not(.old) body #mode#mode::after,
-      html:not(.old) body #theme#theme::after {
+      html:not(.old) body #theme#theme::after,
+      html:not(.old) body #up#up::after,
+      html:not(.old) body #share#share::after {
         content: "";
         position: absolute;
         top: -1px;
@@ -532,7 +593,9 @@
       }
 
       html:not(.old) body #mode#mode:active,
-      html:not(.old) body #theme#theme:active {
+      html:not(.old) body #theme#theme:active,
+      html:not(.old) body #up#up:active,
+      html:not(.old) body #share#share:active {
         transform: scale(1.07);
       }
 
@@ -566,6 +629,12 @@
       <svg viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg>
     </button>
   </nav>
+  <button type="button" id="up" class="float" aria-label="scroll to top">
+    <svg viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></svg>
+  </button>
+  <button type="button" id="share" class="float" aria-label="share page">
+    <svg viewBox="0 0 24 24"><path d="M12 2v13" /> <path d="m16 6-4-4-4 4" /> <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /></svg>
+  </button>
   <main id="frame"><!--content--></main>
   <script>
     (function () {
@@ -647,6 +716,20 @@
       }, false);
 
       var nav = document.getElementById("theme");
+      var up = document.getElementById("up");
+      var share = document.getElementById("share");
+
+      up.addEventListener("click", function () {
+        if ("scrollBehavior" in root.style && root.className !== "old") window.scrollTo({ top: 0, behavior: "smooth" });
+        else window.scrollTo(0, 0);
+      }, false);
+
+      share.addEventListener("click", function () {
+        var url = window.location.href.split("#")[0];
+        if (navigator.share) navigator.share({ title: document.title, url: url }).catch(function () {});
+        else window.prompt("copy this link", url);
+      }, false);
+
       var scrolled = false;
       function onScroll() {
         var now = window.pageYOffset > 8;
@@ -654,6 +737,8 @@
         scrolled = now;
         nav.classList[now ? "add" : "remove"]("scrolled");
         mode.classList[now ? "add" : "remove"]("scrolled");
+        up.classList[now ? "add" : "remove"]("scrolled");
+        share.classList[now ? "add" : "remove"]("scrolled");
       }
       window.addEventListener("scroll", onScroll, { passive: true });
       onScroll();
