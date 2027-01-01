@@ -50,7 +50,7 @@ depending on where you found me, this might differ from my other things. i make 
 **what's new?**
 - updated theme, theme switcher and buttons
 
-*running ***legacy ios mode***:* <sup>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">releases</a></b></sup>
+*running ***legacy ios mode***:* <sup>cater content to ios 6 webkit. <b><a href="https://github.com/xanxyze/xanxyze/releases">releases</a></b></sup> *and ***webrefractor***:* <sup>my own glassmorphic ui implementations (repo may be coming soon)</sup>
 
 **legacy ios mode ***off*****
 <a href="https://github.com/xanxyze/xanxyze/releases"><img width="1024" height="768" alt="off" src="https://github.com/user-attachments/assets/4c8d56fe-3964-4684-9bc1-370481a27dd6" /></a>
