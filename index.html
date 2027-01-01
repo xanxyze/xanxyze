@@ -61,7 +61,7 @@
       --card: #121212;
       --text: #eeeeee;
       --shot-line: rgba(128, 128, 128, .5);
-        --sky-top: #121212;
+      --sky-top: #121212;
       --sky: linear-gradient(to bottom, #121212 0%, #222222 30%, #35191c 55%, #5c1218 80%, #7d0a12 100%);
     }
 
@@ -78,7 +78,8 @@
 
     body {
       margin: 0;
-      padding: 72px 16px 16px;
+      padding: 72px 16px 120px;
+      padding: 72px 16px calc(env(safe-area-inset-bottom, 0px) + 120px);
       color: var(--text);
       font-family: 'IBM Plex Mono', ui-monospace, "SF Mono", Menlo, Courier, monospace;
       line-height: 1.5;
