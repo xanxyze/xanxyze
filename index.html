@@ -443,162 +443,74 @@
       animation: none !important;
     }
 
-    @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-      html:not(.legacyiosmode) #mode,
-      html:not(.legacyiosmode) #mode.scrolled,
-      html:not(.legacyiosmode) #theme,
-      html:not(.legacyiosmode) #theme.scrolled,
-      html:not(.legacyiosmode) #frame {
-        background: rgba(255, 255, 255, .55) !important;
-        color: var(--text) !important;
-        -webkit-backdrop-filter: blur(14px) saturate(180%);
-        backdrop-filter: blur(14px) saturate(180%);
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, .65),
-          inset 1px 1px 2px rgba(255, 255, 255, .45),
-          inset -1px 1px 2px rgba(255, 255, 255, .45),
-          0 4px 16px rgba(0, 0, 0, .18);
-      }
-
-      html:not(.legacyiosmode) #mode,
-      html:not(.legacyiosmode) #mode.scrolled,
-      html:not(.legacyiosmode) #theme,
-      html:not(.legacyiosmode) #theme.scrolled {
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, .65),
-          inset 0 -1px 0 rgba(255, 255, 255, .45),
-          inset 1px -1px 2px rgba(255, 255, 255, .45),
-          inset -1px -1px 2px rgba(255, 255, 255, .45),
-          0 4px 16px rgba(0, 0, 0, .18);
-      }
-
-      html:not(.legacyiosmode) #theme button,
-      html:not(.legacyiosmode) #theme.scrolled button:not([aria-pressed="true"]) {
-        color: var(--text) !important;
-      }
-
-      html:not(.legacyiosmode) #theme::before {
-        background: var(--text) !important;
-      }
-
-      html:not(.legacyiosmode) #theme button[aria-pressed="true"] {
-        color: var(--card) !important;
-      }
-
-      html[data-theme="dark"]:not(.legacyiosmode) #mode,
-      html[data-theme="dark"]:not(.legacyiosmode) #mode.scrolled,
-      html[data-theme="dark"]:not(.legacyiosmode) #theme,
-      html[data-theme="dark"]:not(.legacyiosmode) #theme.scrolled,
-      html[data-theme="dark"]:not(.legacyiosmode) #frame {
-        background: rgba(18, 18, 18, .55) !important;
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, .22),
-          inset 1px 1px 2px rgba(255, 255, 255, .18),
-          inset -1px 1px 2px rgba(255, 255, 255, .18),
-          0 4px 16px rgba(0, 0, 0, .4);
-      }
-
-      html[data-theme="dark"]:not(.legacyiosmode) #mode,
-      html[data-theme="dark"]:not(.legacyiosmode) #mode.scrolled,
-      html[data-theme="dark"]:not(.legacyiosmode) #theme,
-      html[data-theme="dark"]:not(.legacyiosmode) #theme.scrolled {
-        box-shadow:
-          inset 0 1px 0 rgba(255, 255, 255, .22),
-          inset 0 -1px 0 rgba(255, 255, 255, .16),
-          inset 1px -1px 2px rgba(255, 255, 255, .18),
-          inset -1px -1px 2px rgba(255, 255, 255, .18),
-          0 4px 16px rgba(0, 0, 0, .4);
-      }
-
-      @media (prefers-color-scheme: dark) {
-        html:not([data-theme="light"]):not(.legacyiosmode) #mode,
-        html:not([data-theme="light"]):not(.legacyiosmode) #mode.scrolled,
-        html:not([data-theme="light"]):not(.legacyiosmode) #theme,
-        html:not([data-theme="light"]):not(.legacyiosmode) #theme.scrolled,
-        html:not([data-theme="light"]):not(.legacyiosmode) #frame {
-          background: rgba(18, 18, 18, .55) !important;
-          box-shadow:
-            inset 0 1px 0 rgba(255, 255, 255, .22),
-            inset 1px 1px 2px rgba(255, 255, 255, .18),
-            inset -1px 1px 2px rgba(255, 255, 255, .18),
-            0 4px 16px rgba(0, 0, 0, .4);
-        }
-
-        html:not([data-theme="light"]):not(.legacyiosmode) #mode,
-        html:not([data-theme="light"]):not(.legacyiosmode) #mode.scrolled,
-        html:not([data-theme="light"]):not(.legacyiosmode) #theme,
-        html:not([data-theme="light"]):not(.legacyiosmode) #theme.scrolled {
-          box-shadow:
-            inset 0 1px 0 rgba(255, 255, 255, .22),
-            inset 0 -1px 0 rgba(255, 255, 255, .16),
-            inset 1px -1px 2px rgba(255, 255, 255, .18),
-            inset -1px -1px 2px rgba(255, 255, 255, .18),
-            0 4px 16px rgba(0, 0, 0, .4);
-        }
-      }
-    }
-
-    html:not(.legacyiosmode) #mode[aria-pressed="true"] {
-      background: #555555 !important;
-      color: #ffffff !important;
-    }
-
     html {
-      --glass: rgba(255, 255, 255, .24);
-      --rim-a: rgba(255, 255, 255, 1);
-      --rim-b: rgba(255, 255, 255, .25);
-      --lens: rgba(255, 255, 255, .62);
-      --caustic: rgba(255, 255, 255, .42);
-      --drop: rgba(0, 0, 0, .16);
-      --mx: 28%;
-      --my: 10%;
+      --glass: rgba(255, 255, 255, .16);
+      --thick: rgba(255, 255, 255, .56);
+      --card-glass: rgba(255, 255, 255, .62);
+      --rim: rgba(255, 255, 255, .95);
+      --rim-soft: rgba(255, 255, 255, .12);
+      --edge: rgba(0, 0, 0, .07);
+      --light: rgba(255, 255, 255, .35);
+      --pill: rgba(0, 0, 0, .075);
+      --drop: rgba(0, 0, 0, .1);
+      --mx: 30%;
+      --my: 0%;
     }
 
     html[data-theme="dark"] {
-      --glass: rgba(36, 36, 42, .28);
-      --rim-a: rgba(255, 255, 255, .55);
-      --rim-b: rgba(255, 255, 255, .06);
-      --lens: rgba(255, 255, 255, .16);
-      --caustic: rgba(255, 255, 255, .14);
-      --drop: rgba(0, 0, 0, .5);
+      --glass: rgba(255, 255, 255, .05);
+      --thick: rgba(24, 24, 28, .52);
+      --card-glass: rgba(18, 18, 18, .6);
+      --rim: rgba(255, 255, 255, .34);
+      --rim-soft: rgba(255, 255, 255, .04);
+      --edge: rgba(255, 255, 255, .06);
+      --light: rgba(255, 255, 255, .09);
+      --pill: rgba(255, 255, 255, .13);
+      --drop: rgba(0, 0, 0, .34);
     }
 
     @media (prefers-color-scheme: dark) {
       html:not([data-theme="light"]) {
-        --glass: rgba(36, 36, 42, .28);
-        --rim-a: rgba(255, 255, 255, .55);
-        --rim-b: rgba(255, 255, 255, .06);
-        --lens: rgba(255, 255, 255, .16);
-        --caustic: rgba(255, 255, 255, .14);
-        --drop: rgba(0, 0, 0, .5);
+      --glass: rgba(255, 255, 255, .05);
+      --thick: rgba(24, 24, 28, .52);
+      --card-glass: rgba(18, 18, 18, .6);
+      --rim: rgba(255, 255, 255, .34);
+      --rim-soft: rgba(255, 255, 255, .04);
+      --edge: rgba(255, 255, 255, .06);
+      --light: rgba(255, 255, 255, .09);
+      --pill: rgba(255, 255, 255, .13);
+      --drop: rgba(0, 0, 0, .34);
       }
     }
 
     @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+      html:not(.legacyiosmode) body #frame#frame {
+        background: var(--card-glass);
+        -webkit-backdrop-filter: blur(24px) saturate(160%);
+        backdrop-filter: blur(24px) saturate(160%);
+        box-shadow: 0 0 0 .5px var(--edge), 0 12px 40px -16px var(--drop);
+      }
+
       html:not(.legacyiosmode) body #mode#mode,
       html:not(.legacyiosmode) body #theme#theme,
       html:not(.legacyiosmode) body #up#up,
       html:not(.legacyiosmode) body #share#share {
-        background:
-          radial-gradient(120% 150% at var(--mx) var(--my), var(--caustic), transparent 56%),
-          linear-gradient(180deg, var(--lens) -90%, transparent 28%, transparent 74%, var(--lens) 210%),
-          var(--glass) !important;
+        background: radial-gradient(90% 120% at var(--mx) var(--my), var(--light), transparent 60%), var(--glass);
+        color: var(--text);
         border-color: transparent;
-        -webkit-backdrop-filter: blur(12px) saturate(210%) brightness(1.08) contrast(1.04);
-        backdrop-filter: blur(12px) saturate(210%) brightness(1.08) contrast(1.04);
-        box-shadow:
-          inset 0 0 8px -5px var(--rim-a),
-          0 1px 2px var(--drop),
-          0 10px 28px -6px var(--drop) !important;
-        transition: transform .45s cubic-bezier(.34, 1.8, .5, 1), opacity .25s ease, visibility .25s, backdrop-filter .35s ease, -webkit-backdrop-filter .35s ease;
+        -webkit-backdrop-filter: blur(6px) saturate(180%);
+        backdrop-filter: blur(6px) saturate(180%);
+        box-shadow: 0 0 0 .5px var(--edge), 0 6px 20px -6px var(--drop);
+        transition: transform .35s cubic-bezier(.25, .1, .25, 1), opacity .3s ease, visibility .3s, background-color .3s ease;
       }
 
       html:not(.legacyiosmode) body #mode#mode.scrolled,
       html:not(.legacyiosmode) body #theme#theme.scrolled,
       html:not(.legacyiosmode) body #up#up.scrolled,
       html:not(.legacyiosmode) body #share#share.scrolled {
-        -webkit-backdrop-filter: blur(18px) saturate(240%) brightness(1.12) contrast(1.06);
-        backdrop-filter: blur(18px) saturate(240%) brightness(1.12) contrast(1.06);
+        background: radial-gradient(90% 120% at var(--mx) var(--my), var(--light), transparent 60%), var(--thick);
+        -webkit-backdrop-filter: blur(16px) saturate(190%);
+        backdrop-filter: blur(16px) saturate(190%);
       }
 
       html:not(.legacyiosmode) body #mode#mode::after,
@@ -613,7 +525,8 @@
         left: -1px;
         padding: 1px;
         border-radius: inherit;
-        background: linear-gradient(135deg, var(--rim-a), var(--rim-b) 35%, var(--rim-b) 65%, var(--rim-a));
+        background: linear-gradient(170deg, var(--rim), var(--rim-soft) 40%, var(--rim-soft) 68%, var(--rim));
+        opacity: .8;
         -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
         -webkit-mask-composite: xor;
         mask-composite: exclude;
@@ -624,22 +537,23 @@
       html:not(.legacyiosmode) body #theme#theme:active,
       html:not(.legacyiosmode) body #up#up.scrolled:active,
       html:not(.legacyiosmode) body #share#share.scrolled:active {
-        transform: scale(1.07);
+        transform: scale(1.03);
       }
 
       html:not(.legacyiosmode) body #theme#theme::before {
-        background: var(--lens) !important;
-        box-shadow: inset 0 0 0 .5px var(--rim-a), 0 2px 8px var(--drop);
-        transition: transform .5s cubic-bezier(.34, 1.45, .5, 1);
+        background: var(--pill);
+        box-shadow: none;
+        transition: transform .35s cubic-bezier(.25, .1, .25, 1);
       }
 
-      html:not(.legacyiosmode) body #theme#theme button {
-        color: var(--text) !important;
+      html:not(.legacyiosmode) body #theme#theme button,
+      html:not(.legacyiosmode) body #theme#theme button[aria-pressed="true"] {
+        color: var(--text);
       }
 
       html:not(.legacyiosmode) body #mode#mode[aria-pressed="true"] {
-        background: var(--text) !important;
-        color: var(--card) !important;
+        background: var(--text);
+        color: var(--card);
       }
     }
   </style>
